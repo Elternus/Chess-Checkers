@@ -35,3 +35,11 @@
 ## Команда проекта
 - [Сорокин Дмитрий](https://github.com/Elternus) — Back-End Engineer; Designer; Tester
 - [Данилов Максим](https://github.com/max1390maximd-pixel) — Front-End/Back-End Engineer; Tester
+
+## Скриншоты
+
+<img width="271" height="480" alt="image" src="https://github.com/user-attachments/assets/161c3392-9b0f-431d-9241-c8848a4f9a40" />
+<img width="271" height="480" alt="image" src="https://github.com/user-attachments/assets/1ad2deec-7a16-456b-82b0-61e562b78353" />
+
+<img width="271" height="480" alt="image" src="https://github.com/user-attachments/assets/9c90da96-55be-487b-9f76-7da1afdbd885" />
+<img width="271" height="480" alt="image" src="https://github.com/user-attachments/assets/f1004633-8b13-407b-a397-739bd1ca1a43" />
