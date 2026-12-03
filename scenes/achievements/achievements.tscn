@@ -1,0 +1,80 @@
+[gd_scene load_steps=7 format=3 uid="uid://bamp3y7nfssf7"]
+
+[ext_resource type="Script" uid="uid://brcvl8m7eblkf" path="res://scripts/ui/achievements.gd" id="1"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="4_erpe0"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="4_w2xud"]
+[ext_resource type="LabelSettings" uid="uid://7knl4v8phnt4" path="res://assets/fonts/label_massage.tres" id="5_sg7pc"]
+
+[node name="Achievements" type="Control" node_paths=PackedStringArray("list_container", "progress_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+list_container = NodePath("MarginContainer/VBoxContainer/ScrollContainer/AchievementList")
+progress_label = NodePath("MarginContainer/VBoxContainer/ProgressLabel")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Достижения"
+label_settings = ExtResource("4_erpe0")
+horizontal_alignment = 1
+
+[node name="ProgressLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Получено: 0 / 6"
+label_settings = ExtResource("5_sg7pc")
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="AchievementList" type="VBoxContainer" parent="MarginContainer/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("4_w2xud")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

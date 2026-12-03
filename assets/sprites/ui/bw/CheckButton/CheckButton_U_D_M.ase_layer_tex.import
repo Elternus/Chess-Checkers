@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://dfx366lk6daxd"
+path="res://.godot/imported/CheckButton_U_D_M.ase_layer_tex-11ea8b32a0534b365bac7dda4f6b135f.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/bw/CheckButton/CheckButton_U_D_M.ase_layer_tex"
+dest_files=["res://.godot/imported/CheckButton_U_D_M.ase_layer_tex-11ea8b32a0534b365bac7dda4f6b135f.res"]
+
+[params]
+

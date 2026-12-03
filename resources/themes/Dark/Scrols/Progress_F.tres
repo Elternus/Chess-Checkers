@@ -1,0 +1,16 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://bf45nipvtdqqq"]
+
+[ext_resource type="Texture2D" uid="uid://b4p4yxju5o0kc" path="res://assets/sprites/ui/dark/Other/ProgressBar_F.ase_layer_tex" id="1_w2joa"]
+
+[resource]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+texture = ExtResource("1_w2joa")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1

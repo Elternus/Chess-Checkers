@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://d2u1s3qk4j20i"
+path="res://.godot/imported/DefaultAvatar_Light.ase_layer_tex-8ca0eebc716a88a3bdfdd59fca390c11.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/DefaultAvatar_Light.ase_layer_tex"
+dest_files=["res://.godot/imported/DefaultAvatar_Light.ase_layer_tex-8ca0eebc716a88a3bdfdd59fca390c11.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://c53agpynfqrs5"
+path="res://.godot/imported/BotAvatar_Light_H.ase_layer_tex-781de79a7800360d150c130e21123d8d.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/BotAvatar_Light_H.ase_layer_tex"
+dest_files=["res://.godot/imported/BotAvatar_Light_H.ase_layer_tex-781de79a7800360d150c130e21123d8d.res"]
+
+[params]
+

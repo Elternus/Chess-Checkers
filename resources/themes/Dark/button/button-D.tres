@@ -1,0 +1,16 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://b6ddl0mi7eeth"]
+
+[ext_resource type="Texture2D" uid="uid://bnpftp0qdtfxg" path="res://assets/sprites/ui/dark/Buttons/Button_D.ase_layer_tex" id="1_wr3h5"]
+
+[resource]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+texture = ExtResource("1_wr3h5")
+texture_margin_left = 30.0
+texture_margin_top = 33.0
+texture_margin_right = 33.0
+texture_margin_bottom = 30.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 2

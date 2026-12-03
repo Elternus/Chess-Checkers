@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://ckpig2so71wl2"
+path="res://.godot/imported/Alarm_N.ase_layer_tex-dc511dd0fa19a69a9845626c36f2e17e.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/alarm/Alarm_N.ase_layer_tex"
+dest_files=["res://.godot/imported/Alarm_N.ase_layer_tex-dc511dd0fa19a69a9845626c36f2e17e.res"]
+
+[params]
+

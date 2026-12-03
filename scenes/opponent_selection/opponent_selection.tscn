@@ -1,0 +1,87 @@
+[gd_scene load_steps=6 format=3 uid="uid://cth2oivlwe5a2"]
+
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="1_jeuu3"]
+[ext_resource type="Script" uid="uid://c8sbmewcskhh5" path="res://scripts/ui/opponent_selection.gd" id="1_joihy"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_d60uq"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_t3uuu"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_vk8ie"]
+
+[node name="OpponentSelection" type="Control" node_paths=PackedStringArray("title_label")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_joihy")
+title_label = NodePath("MarginContainer/VBoxContainer/TitleLabel")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_d60uq")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.00227, 1)
+script = ExtResource("3_t3uuu")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="None" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Выбор режима"
+label_settings = ExtResource("1_jeuu3")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 50
+
+[node name="ComputerButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Игра с ботом"
+
+[node name="LocalButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "С другим игроком"
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("5_vk8ie")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/ComputerButton" to="." method="_on_computer_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/LocalButton" to="." method="_on_local_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

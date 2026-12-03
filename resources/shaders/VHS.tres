@@ -1,0 +1,24 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cky1t1ox5uy13"]
+
+[ext_resource type="Shader" uid="uid://nhhfglte3cut" path="res://resources/shaders/vhs.gdshader" id="1_xxp5m"]
+
+[resource]
+shader = ExtResource("1_xxp5m")
+shader_parameter/scanline_count = 300.0
+shader_parameter/scanline_intensity = 0.4
+shader_parameter/luminance_blur = 1.0
+shader_parameter/chroma_bleed = 1.0
+shader_parameter/chroma_shift = 1.1
+shader_parameter/tracking_height = 0.0
+shader_parameter/tracking_distortion = 0.0
+shader_parameter/tracking_noise = 0.0
+shader_parameter/wobble_intensity = 0.001
+shader_parameter/wobble_frequency = 1.0
+shader_parameter/tape_noise_intensity = 0.1
+shader_parameter/tape_noise_color = 0.71
+shader_parameter/chroma_streak_frequency = 0.03
+shader_parameter/chroma_streak_intensity = 0.2
+shader_parameter/chroma_streak_height = 0.1
+shader_parameter/dropout_frequency = 0.01
+shader_parameter/dropout_intensity = 0.2
+shader_parameter/dropout_height = 0.15

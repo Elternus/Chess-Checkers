@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://chpr3jncivjjy"
+path="res://.godot/imported/CheckBox_U_D.ase_layer_tex-4841c8912080872d813ab7312ce18c06.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/CheckBox/CheckBox_U_D.ase_layer_tex"
+dest_files=["res://.godot/imported/CheckBox_U_D.ase_layer_tex-4841c8912080872d813ab7312ce18c06.res"]
+
+[params]
+

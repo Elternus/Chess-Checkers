@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://bhgnitv38xn4k"
+path="res://.godot/imported/ScrolArea_B_V.ase_layer_tex-6ee52b3f7b5675e9e025cd06b1ab78a8.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/Scrol/ScrolArea_B_V.ase_layer_tex"
+dest_files=["res://.godot/imported/ScrolArea_B_V.ase_layer_tex-6ee52b3f7b5675e9e025cd06b1ab78a8.res"]
+
+[params]
+

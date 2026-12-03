@@ -1,0 +1,110 @@
+[gd_scene load_steps=6 format=3 uid="uid://dyskeoogrxvyf"]
+
+[ext_resource type="Script" uid="uid://bluphaqp5enok" path="res://scripts/ui/lan_selection.gd" id="1_tgufs"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_lmirr"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="2_tgufs"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_5a5p6"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_3gr4j"]
+
+[node name="LanSelection" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tgufs")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_lmirr")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_5a5p6")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="None" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Игра по сети"
+label_settings = ExtResource("2_tgufs")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="CreateGameButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100.855)
+layout_mode = 2
+text = "Создать
+ локальную игру"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="None" type="Control" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="IPLabel" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "IP-адрес сервера"
+label_settings = ExtResource("2_tgufs")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="IPInput" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+placeholder_text = "Например: 192.168.1.100"
+
+[node name="ConnectButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Подключиться к игре"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+label_settings = ExtResource("2_tgufs")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("5_3gr4j")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/CreateGameButton" to="." method="_on_create_game_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/ConnectButton" to="." method="_on_connect_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

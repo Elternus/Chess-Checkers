@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://338mchrjw7he"
+path="res://.godot/imported/Square_RO.ase_layer_tex-f9ebe0c2308b80959786826da76e56fd.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/Panels/Square_RO.ase_layer_tex"
+dest_files=["res://.godot/imported/Square_RO.ase_layer_tex-f9ebe0c2308b80959786826da76e56fd.res"]
+
+[params]
+

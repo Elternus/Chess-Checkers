@@ -1,0 +1,14 @@
+Panel
+Control
+AnimatedSprite2D
+VBoxContainer
+HSeparator
+Label
+TextureRect
+TextEdit
+MarginContainer
+Node
+OptionButton
+CheckBox
+HSlider
+Button

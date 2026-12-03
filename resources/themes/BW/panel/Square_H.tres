@@ -1,0 +1,16 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://bo8ci5lixc42"]
+
+[ext_resource type="Texture2D" uid="uid://bxbvht8l3cqdh" path="res://assets/sprites/ui/bw/Panels/Square_H.ase_layer_tex" id="1_ec2ql"]
+
+[resource]
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 3.0
+texture = ExtResource("1_ec2ql")
+texture_margin_left = 3.0
+texture_margin_top = 3.0
+texture_margin_right = 3.0
+texture_margin_bottom = 3.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1

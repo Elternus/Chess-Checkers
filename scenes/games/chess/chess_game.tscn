@@ -1,0 +1,187 @@
+[gd_scene load_steps=9 format=3 uid="uid://f5wa2f77ruhb"]
+
+[ext_resource type="Script" uid="uid://dubjafc8hrd85" path="res://scripts/games/types/Chess/chess_game_fischer.gd" id="1_er6ck"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_g55lq"]
+[ext_resource type="Texture2D" uid="uid://ckpig2so71wl2" path="res://assets/sprites/ui/all/alarm/Alarm_N.ase_layer_tex" id="3_bn8v6"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_v15v3"]
+[ext_resource type="FontFile" uid="uid://cfkbsuys663c2" path="res://assets/fonts/ALARM-Regular.ttf" id="4_6xd0s"]
+[ext_resource type="LabelSettings" uid="uid://dmp3suryoj078" path="res://assets/fonts/label_settings2.tres" id="4_g55lq"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="7_6cnfn"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g55lq"]
+font = ExtResource("4_6xd0s")
+
+[node name="ChessGame" type="Control" node_paths=PackedStringArray("top_clock_rect", "top_clock_label", "bottom_clock_rect", "bottom_clock_label", "board", "status_label", "return_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_er6ck")
+clock_active_color = Color(0.823529, 0.270588, 0.192157, 1)
+clock_inactive_color = Color(0.646779, 0, 0.14242, 1)
+top_clock_rect = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Control/Alarm")
+top_clock_label = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Control/Alarm/Time")
+bottom_clock_rect = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Control2/Alarm2")
+bottom_clock_label = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Control2/Alarm2/Time")
+board_border_width = 15.0
+board = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Board")
+status_label = NodePath("MarginContainer/VBoxContainer/Panel/StatusLabel")
+return_button = NodePath("MarginContainer/VBoxContainer/ReturnButton")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_g55lq")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_v15v3")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_type_variation = &"BW"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -30.0
+offset_right = 250.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Статус
+Статус с2"
+label_settings = ExtResource("4_g55lq")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 5
+
+[node name="Control" type="Control" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Alarm" type="TextureRect" parent="MarginContainer/VBoxContainer/VBoxContainer/Control"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -121.5
+offset_top = -40.5
+offset_right = 121.5
+offset_bottom = 40.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_bn8v6")
+
+[node name="Time" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Control/Alarm"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -91.5
+offset_top = -18.5
+offset_right = 92.5
+offset_bottom = 5.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "000:00"
+label_settings = SubResource("LabelSettings_g55lq")
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Board" type="GridContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(480, 480)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 8
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Control2" type="Control" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Alarm2" type="TextureRect" parent="MarginContainer/VBoxContainer/VBoxContainer/Control2"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -121.5
+offset_top = -40.5
+offset_right = 121.5
+offset_bottom = 40.5
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("3_bn8v6")
+
+[node name="Time" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer/Control2/Alarm2"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -91.5
+offset_top = -18.5
+offset_right = 92.5
+offset_bottom = 5.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "000:00"
+label_settings = SubResource("LabelSettings_g55lq")
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 30
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("7_6cnfn")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

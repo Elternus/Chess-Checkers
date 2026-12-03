@@ -1,0 +1,63 @@
+keys,ru,en,_comment
+MENU_PLAY,Играть,Play,Главное меню
+MENU_SETTINGS,Настройки,Settings,
+MENU_TUTORIAL,Обучение,Tutorial,
+MENU_PROFILE,Профиль,Profile,
+MENU_EXIT,Выход,Exit,
+BUTTON_BACK,Назад,Back,Общие кнопки
+BUTTON_RESTART,Рестарт,Restart,
+BUTTON_SURRENDER,Сдаться,Surrender,
+BUTTON_REMATCH,Реванш,Rematch,
+SETTINGS_LANGUAGE,Язык,Language,Экран настроек
+SETTINGS_THEME,Тема,Theme,
+SETTINGS_MUSIC,Музыка,Music,
+SETTINGS_SFX,Эффекты,Sound effects,
+SETTINGS_VHS,VHS-эффект,VHS effect,
+SETTINGS_HINTS,Подсказки ходов,Move hints,
+SETTINGS_PIECE_SKIN,Вид фигур,Piece style,
+THEME_LIGHT,Светлая,Light,Пункты списка тем
+THEME_DARK,Тёмная,Dark,
+THEME_BW,Чёрно-белая,Black and white,
+SKIN_SYSTEM,Стандартный,Default,Пункты списка скинов
+SKIN_CREAM,Кремовый,Cream,
+SKIN_GLITH,Глитч,Glitch,
+PROFILE_TITLE,Профиль,Profile,Экран профиля
+PROFILE_INFO,Информация,Information,
+PROFILE_STATS,Статистика,Statistics,
+PROFILE_HISTORY,Последние партии,Recent games,
+PROFILE_NICKNAME_HINT,Введите ник,Enter nickname,
+PROFILE_CHOOSE_PHOTO,Выбрать фото,Choose photo,
+GAME_CHESS,Шахматы,Chess,Название игры
+GAME_CHECKERS,Шашки,Checkers,
+GAME_CHAPAEV,Чапаев,Chapaev,
+MODE_CLASSIC,классика,classic,Режим (пишите строчными)
+MODE_CHESS960,шахматы 960,chess 960,
+MODE_BLITZ,блиц,blitz,
+MODE_RAPID,рапид,rapid,
+MODE_BULLET,пуля,bullet,
+MODE_CUSTOM,свой контроль,custom time,
+MODE_GIVEAWAY,поддавки,giveaway,Для шашек
+OPP_BOT,Бот,Bot,Соперник
+OPP_LOCAL,Человек,Human,
+OPP_NETWORK,Игрок по сети,Network player,
+DIFFICULTY_EASY,лёгкий,easy,Сложность бота (строчными)
+DIFFICULTY_NORMAL,средний,normal,
+DIFFICULTY_HARD,сложный,hard,
+RESULT_WIN,Победа,Win,Исход партии
+RESULT_LOSS,Поражение,Loss,
+RESULT_DRAW,Ничья,Draw,
+STATUS_WHITE_TURN,Ход белых,White to move,Статус партии
+STATUS_BLACK_TURN,Ход чёрных,Black to move,
+STATUS_CHECK_WHITE,Шах! Ход белых,Check! White to move,
+STATUS_CHECK_BLACK,Шах! Ход чёрных,Check! Black to move,
+STATUS_MATE_WHITE_WIN,Мат! Победили белые,Checkmate! White wins,
+STATUS_MATE_BLACK_WIN,Мат! Победили чёрные,Checkmate! Black wins,
+STATUS_STALEMATE,Пат! Ничья,Stalemate! Draw,
+STATUS_DRAW_INSUFFICIENT,Ничья! Недостаточно фигур для мата,Draw! Insufficient material,
+STATUS_DRAW_50,Ничья! Правило 50 ходов,Draw! Fifty-move rule,
+STATUS_DRAW_REPETITION,Ничья! Троекратное повторение позиции,Draw! Threefold repetition,
+PROMOTION_TITLE,Выберите фигуру,Choose a piece,Превращение пешки
+PIECE_QUEEN,Ферзь,Queen,
+PIECE_ROOK,Ладья,Rook,
+PIECE_BISHOP,Слон,Bishop,
+PIECE_KNIGHT,Конь,Knight,

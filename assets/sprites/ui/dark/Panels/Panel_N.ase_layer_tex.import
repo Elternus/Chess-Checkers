@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://dfexklrcdupfu"
+path="res://.godot/imported/Panel_N.ase_layer_tex-9a1884f70b0983ead232fef6a28d2043.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/dark/Panels/Panel_N.ase_layer_tex"
+dest_files=["res://.godot/imported/Panel_N.ase_layer_tex-9a1884f70b0983ead232fef6a28d2043.res"]
+
+[params]
+

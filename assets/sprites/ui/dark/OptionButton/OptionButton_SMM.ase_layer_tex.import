@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://d22o6l8rvblve"
+path="res://.godot/imported/OptionButton_SMM.ase_layer_tex-6e6343ed80dfb69f47307e55d2e0447d.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/dark/OptionButton/OptionButton_SMM.ase_layer_tex"
+dest_files=["res://.godot/imported/OptionButton_SMM.ase_layer_tex-6e6343ed80dfb69f47307e55d2e0447d.res"]
+
+[params]
+

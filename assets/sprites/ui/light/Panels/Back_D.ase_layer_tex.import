@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://ch8siux46dos2"
+path="res://.godot/imported/Back_D.ase_layer_tex-55cb0c950e9bac0e530c538cc2e3db6d.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/Panels/Back_D.ase_layer_tex"
+dest_files=["res://.godot/imported/Back_D.ase_layer_tex-55cb0c950e9bac0e530c538cc2e3db6d.res"]
+
+[params]
+

@@ -1,0 +1,16 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://d4l3n8sp4k1s4"]
+
+[ext_resource type="Texture2D" uid="uid://c0tvoddtdia24" path="res://assets/sprites/ui/dark/Panels/Back_H.ase_layer_tex" id="1_524vp"]
+
+[resource]
+content_margin_left = 15.0
+content_margin_top = 9.0
+content_margin_right = 3.0
+content_margin_bottom = 9.0
+texture = ExtResource("1_524vp")
+texture_margin_left = 30.0
+texture_margin_top = 30.0
+texture_margin_right = 30.0
+texture_margin_bottom = 30.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 2

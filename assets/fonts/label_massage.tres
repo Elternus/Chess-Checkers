@@ -1,0 +1,14 @@
+[gd_resource type="LabelSettings" script_class="ThemedLabelSettings" load_steps=3 format=3 uid="uid://7knl4v8phnt4"]
+
+[ext_resource type="FontFile" uid="uid://cb8vod5sx6ofx" path="res://assets/fonts/ANALOG-Regular.ttf" id="1_er7c6"]
+[ext_resource type="Script" uid="uid://nt7wosxxxem7" path="res://scripts/settings/themed_label_settings.gd" id="2_8iy0x"]
+
+[resource]
+font = ExtResource("1_er7c6")
+font_size = 20
+outline_color = Color(1, 1, 1, 0)
+shadow_offset = Vector2(-1.5, 0)
+script = ExtResource("2_8iy0x")
+font_color_index = 0
+shadow_color_index = 4
+metadata/_custom_type_script = "uid://nt7wosxxxem7"

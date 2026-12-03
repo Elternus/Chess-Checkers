@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://qsg8mlvx4ebq"
+path="res://.godot/imported/Bot_Dark_Down.ase_layer_tex-412d55a174cbd702cfeaae73e9ff018a.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/Bot_Dark_Down.ase_layer_tex"
+dest_files=["res://.godot/imported/Bot_Dark_Down.ase_layer_tex-412d55a174cbd702cfeaae73e9ff018a.res"]
+
+[params]
+

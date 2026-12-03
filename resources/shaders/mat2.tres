@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://5ck83ocj3arm"]
+
+[ext_resource type="Shader" uid="uid://dkkisgg2ip4jb" path="res://resources/shaders/sh2.gdshader" id="1_0lorm"]
+
+[resource]
+shader = ExtResource("1_0lorm")
+shader_parameter/bg_color = Color(0, 0.12, 0.12, 1)
+shader_parameter/fg_color = Color(0, 0.05, 0.05, 1)
+shader_parameter/grid_size = Vector2(300, 150)
+shader_parameter/mirrored = true
+shader_parameter/start = 0.354
+shader_parameter/breathe_amount = 0.155
+shader_parameter/breathe_speed = 1.0
+shader_parameter/noise_amount = 0.026
+shader_parameter/fps = 20.0

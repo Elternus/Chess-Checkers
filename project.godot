@@ -1,0 +1,75 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="CnC"
+config/tags=PackedStringArray("аврора_ос", "шахматы", "шашки")
+run/main_scene="uid://s1yo54m1uxar"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+
+[aseprite]
+
+import/import_plugin/default_automatic_importer="SpriteFrames"
+
+[audio]
+
+buses/default_bus_layout="res://assets/audio/default_bus_layout.tres"
+
+[autoload]
+
+GameData="*res://scripts/autoload/game_data.gd"
+GameSession="*res://scripts/autoload/game_session.gd"
+PlayerStats="*res://scripts/autoload/player_stats.gd"
+SettingsApplier="*res://scripts/autoload/settings_applier.gd"
+LanNetwork="*res://scripts/autoload/lan_network.gd"
+
+[display]
+
+window/size/viewport_width=540
+window/size/viewport_height=960
+window/stretch/mode="viewport"
+window/stretch/aspect="expand"
+
+[editor]
+
+version_control/autoload_on_startup=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg")
+
+[file_customization]
+
+folder_colors={
+"res://addons/": "gray",
+"res://addons/AsepriteWizard/": "gray",
+"res://animations/": "red",
+"res://assets/": "teal",
+"res://assets/sprites/": "teal",
+"res://localization/": "purple",
+"res://resources/": "green",
+"res://scenes/": "orange",
+"res://scripts/": "yellow"
+}
+
+[global_group]
+
+vhs_effect=""
+
+[gui]
+
+theme/custom="uid://cjbilnsp50q12"
+theme/custom_font="uid://cb8vod5sx6ofx"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

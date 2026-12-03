@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://bw28wlipf5vls"
+path="res://.godot/imported/Tree_SA.ase_layer_tex-e0bb7ac50de33993e60d10a983b42567.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/bw/Tree/Tree_SA.ase_layer_tex"
+dest_files=["res://.godot/imported/Tree_SA.ase_layer_tex-e0bb7ac50de33993e60d10a983b42567.res"]
+
+[params]
+

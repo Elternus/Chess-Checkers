@@ -1,0 +1,16 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://bpgyd260t1xkk"]
+
+[ext_resource type="Texture2D" uid="uid://bugl34bqpgs7g" path="res://assets/sprites/ui/bw/Panels/Panel_N.ase_layer_tex" id="1_p7ghq"]
+
+[resource]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+texture = ExtResource("1_p7ghq")
+texture_margin_left = 30.0
+texture_margin_top = 30.0
+texture_margin_right = 30.0
+texture_margin_bottom = 30.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1

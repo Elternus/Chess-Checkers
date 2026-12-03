@@ -1,0 +1,164 @@
+[gd_scene load_steps=12 format=3 uid="uid://d1ydgrex7hg0x"]
+
+[ext_resource type="Script" uid="uid://dno44rrcvmem1" path="res://scripts/games/types/Chess/chess_game_bot_hard.gd" id="1_bfykb"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_uk0jt"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_qggtq"]
+[ext_resource type="Texture2D" uid="uid://qsg8mlvx4ebq" path="res://assets/sprites/ui/all/profile/Bot_Dark_Down.ase_layer_tex" id="4_4r0nn"]
+[ext_resource type="Script" uid="uid://cjv2yl47s303d" path="res://scripts/settings/themed_texture_rect.gd" id="5_vhbca"]
+[ext_resource type="Texture2D" uid="uid://dda4my1osm3hk" path="res://assets/sprites/ui/all/profile/Bot_Light_Down.ase_layer_tex" id="6_ge02s"]
+[ext_resource type="Texture2D" uid="uid://dsa54wmd0irp6" path="res://assets/sprites/ui/all/profile/Bot_BW_Down.ase_layer_tex" id="7_4k7me"]
+[ext_resource type="LabelSettings" uid="uid://7knl4v8phnt4" path="res://assets/fonts/label_massage.tres" id="8_w1xnc"]
+[ext_resource type="LabelSettings" uid="uid://dmp3suryoj078" path="res://assets/fonts/label_settings2.tres" id="9_06djo"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="10_hbf33"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qpvj7"]
+
+[node name="ChessGameBot" type="Control" node_paths=PackedStringArray("opponent_rect", "opponent_label", "board", "status_label", "return_button", "restart_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_bfykb")
+board_border_width = 15.0
+opponent_rect = NodePath("MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect/TextureRect")
+opponent_label = NodePath("MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect/TextEdit")
+board = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Board")
+status_label = NodePath("MarginContainer/VBoxContainer/Panel/StatusLabel")
+return_button = NodePath("MarginContainer/VBoxContainer/HBoxContainer/ReturnButton")
+restart_button = NodePath("MarginContainer/VBoxContainer/HBoxContainer/RestartButton")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_uk0jt")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_qggtq")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBC-inf" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="None3" type="Control" parent="MarginContainer/VBoxContainer/HBC-inf"]
+layout_mode = 2
+
+[node name="ThemedTextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/HBC-inf"]
+layout_mode = 2
+texture = ExtResource("4_4r0nn")
+script = ExtResource("5_vhbca")
+light_texture = ExtResource("6_ge02s")
+dark_texture = ExtResource("4_4r0nn")
+bw_texture = ExtResource("7_4k7me")
+metadata/_custom_type_script = "uid://cjv2yl47s303d"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 110.0
+offset_bottom = 110.0
+
+[node name="TextEdit" type="Label" parent="MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect"]
+layout_mode = 2
+anchor_left = 0.273
+anchor_top = 0.286
+anchor_right = 0.874
+anchor_bottom = 0.719
+offset_left = -1.948
+offset_top = 12.68
+offset_right = -1.02402
+offset_bottom = 10.452
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_qpvj7")
+text = "CheckersBotMedium"
+label_settings = ExtResource("8_w1xnc")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_type_variation = &"BW"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -30.0
+offset_right = 250.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Статус
+Статус с2"
+label_settings = ExtResource("9_06djo")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Board" type="GridContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(480, 480)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 8
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "Назад"
+
+[node name="RestartButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "Рестарт"
+
+[node name="None4" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Panel-VHS" parent="." instance=ExtResource("10_hbf33")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/HBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

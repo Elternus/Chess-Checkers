@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://ch1150debfyfe"]
+
+[ext_resource type="Shader" uid="uid://r1406y7fjc5w" path="res://resources/shaders/crt.gdshader" id="1_3nwyq"]
+
+[resource]
+shader = ExtResource("1_3nwyq")
+shader_parameter/mask_density = 400.0
+shader_parameter/mask_intensity = 0.2
+shader_parameter/convergence_intensity = 0.02
+shader_parameter/halation_intensity = 0.5
+shader_parameter/halation_radius = 2.0
+shader_parameter/tv_brightness = -0.1
+shader_parameter/tv_contrast = 1.25
+shader_parameter/tv_saturation = 0.75
+shader_parameter/vignette_intensity = 0.5
+shader_parameter/vignette_smoothness = 0.5
+shader_parameter/corner_radius = 0.01
+shader_parameter/border_thickness_horizontal = 0.006
+shader_parameter/border_thickness_vertical = 0.008
+shader_parameter/border_smoothness = 0.002

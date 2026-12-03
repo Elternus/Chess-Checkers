@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://cfdp3uwhyo8k2"
+path="res://.godot/imported/Profile_Light_Up.ase_layer_tex-75dd946816a36ad8630456420af30cf6.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/Profile_Light_Up.ase_layer_tex"
+dest_files=["res://.godot/imported/Profile_Light_Up.ase_layer_tex-75dd946816a36ad8630456420af30cf6.res"]
+
+[params]
+

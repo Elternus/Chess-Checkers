@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://dm4r8nkdtqlly"
+path="res://.godot/imported/TabBar_Left.ase_layer_tex-908ad7bf21d913742f2b356e78962864.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/dark/TabBar/TabBar_Left.ase_layer_tex"
+dest_files=["res://.godot/imported/TabBar_Left.ase_layer_tex-908ad7bf21d913742f2b356e78962864.res"]
+
+[params]
+

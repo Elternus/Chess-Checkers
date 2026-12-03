@@ -1,0 +1,14 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://v7rtwv7nssrh"]
+
+[ext_resource type="Texture2D" uid="uid://vjg5kt63ow2j" path="res://assets/sprites/ui/light/Buttons/Button_N.ase_layer_tex" id="1_eqexr"]
+
+[resource]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+texture = ExtResource("1_eqexr")
+texture_margin_left = 30.0
+texture_margin_top = 30.0
+texture_margin_right = 33.0
+texture_margin_bottom = 30.0

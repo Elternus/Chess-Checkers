@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://di7vm5xp88pk2"
+path="res://.godot/imported/BotAvatar_BW_M.ase_layer_tex-19a3791ea7e2e728f44bbdbd6cdeeb3d.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/BotAvatar_BW_M.ase_layer_tex"
+dest_files=["res://.godot/imported/BotAvatar_BW_M.ase_layer_tex-19a3791ea7e2e728f44bbdbd6cdeeb3d.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://qjw3d8bebayc"
+path="res://.godot/imported/TabBar_Cross.ase_layer_tex-7b8860c4e72384be9f1bc056dd43fb23.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/bw/TabBar/TabBar_Cross.ase_layer_tex"
+dest_files=["res://.godot/imported/TabBar_Cross.ase_layer_tex-7b8860c4e72384be9f1bc056dd43fb23.res"]
+
+[params]
+

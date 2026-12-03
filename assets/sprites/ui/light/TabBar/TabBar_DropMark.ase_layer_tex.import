@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://ckccxppdn1gjm"
+path="res://.godot/imported/TabBar_DropMark.ase_layer_tex-c62ee16f3be0044a56b65d03a20329f9.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/TabBar/TabBar_DropMark.ase_layer_tex"
+dest_files=["res://.godot/imported/TabBar_DropMark.ase_layer_tex-c62ee16f3be0044a56b65d03a20329f9.res"]
+
+[params]
+

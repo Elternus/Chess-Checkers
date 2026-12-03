@@ -1,0 +1,587 @@
+[gd_scene load_steps=22 format=3 uid="uid://c4oae0t67xgeo"]
+
+[ext_resource type="Script" uid="uid://cdnncc6gq1q3a" path="res://scripts/profile/profile_menu.gd" id="1_5wtn8"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="1_i2it1"]
+[ext_resource type="Texture2D" uid="uid://d1hto066vme7j" path="res://assets/sprites/ui/all/profile/Profile_Dark_Down.ase_layer_tex" id="2_4cwwv"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="2_bhy3x"]
+[ext_resource type="Texture2D" uid="uid://vaw01m1xf6wv" path="res://assets/sprites/ui/all/profile/DefaultAvatar_N.ase_layer_tex" id="2_syu8n"]
+[ext_resource type="Script" uid="uid://cjv2yl47s303d" path="res://scripts/settings/themed_texture_rect.gd" id="3_il0f0"]
+[ext_resource type="Texture2D" uid="uid://c42ab02iymrvx" path="res://assets/sprites/ui/all/profile/Profile_Light_Down.ase_layer_tex" id="4_5wtn8"]
+[ext_resource type="FontFile" uid="uid://cb8vod5sx6ofx" path="res://assets/fonts/ANALOG-Regular.ttf" id="5_qsu5w"]
+[ext_resource type="Texture2D" uid="uid://de3nsl0ijn60m" path="res://assets/sprites/ui/all/profile/Profile_BW_Down.ase_layer_tex" id="5_syu8n"]
+[ext_resource type="Texture2D" uid="uid://gnsxvgnwuwet" path="res://assets/sprites/ui/all/profile/Profile_Dark_Up.ase_layer_tex" id="6_34bp6"]
+[ext_resource type="Texture2D" uid="uid://cfdp3uwhyo8k2" path="res://assets/sprites/ui/all/profile/Profile_Light_Up.ase_layer_tex" id="7_4cgey"]
+[ext_resource type="Texture2D" uid="uid://bpfpepxr80w6q" path="res://assets/sprites/ui/all/profile/Profile_BW_Up.ase_layer_tex" id="8_4qp2u"]
+[ext_resource type="Script" uid="uid://ckfrnygc7t5sw" path="res://scripts/profile/help.gd" id="11_5wtn8"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="14_4cgey"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="15_4qp2u"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="16_4qp2u"]
+[ext_resource type="LabelSettings" uid="uid://b1pnjkv4wews6" path="res://assets/fonts/label_settings_3.tres" id="16_l1agw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_l1agw"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4mghy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5ffed"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4cwwv"]
+
+[node name="Profile" type="Control" node_paths=PackedStringArray("avatar_rect", "nickname_edit", "choose_photo_button", "return_button", "chess_bot_label", "chess_player_label", "checkers_bot_label", "checkers_player_label", "chapaev_bot_label", "chapaev_player_label", "recent_box")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5wtn8")
+avatar_rect = NodePath("MC/VBC/VBP-profile/VBC-inf/HBC-inf/ThemedTextureRect/TextureRect")
+nickname_edit = NodePath("MC/VBC/VBP-profile/VBC-inf/HBC-inf/ThemedTextureRect/TextEdit")
+choose_photo_button = NodePath("MC/VBC/VBP-profile/VBC-inf/MarginContainer/ChoosePhotoButton")
+return_button = NodePath("MC/VBC/MarginContainer/ReturnButton")
+default_avatar = ExtResource("2_syu8n")
+chess_bot_label = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer/Label2")
+chess_player_label = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer2/Label2")
+checkers_bot_label = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer/Label2")
+checkers_player_label = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer2/Label2")
+chapaev_bot_label = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer/Label2")
+chapaev_player_label = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer2/Label2")
+recent_box = NodePath("MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("14_4cgey")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("15_4qp2u")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MC" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBC" type="VBoxContainer" parent="MC"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="None" type="Control" parent="MC/VBC"]
+layout_mode = 2
+
+[node name="VBP-profile" type="VBoxContainer" parent="MC/VBC"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MC/VBC/VBP-profile"]
+layout_mode = 2
+text = "Профиль"
+label_settings = ExtResource("1_i2it1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBC-inf" type="VBoxContainer" parent="MC/VBC/VBP-profile"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBC-inf" type="HBoxContainer" parent="MC/VBC/VBP-profile/VBC-inf"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-profile/VBC-inf/HBC-inf"]
+layout_mode = 2
+
+[node name="ThemedTextureRect" type="TextureRect" parent="MC/VBC/VBP-profile/VBC-inf/HBC-inf"]
+layout_mode = 2
+texture = ExtResource("2_4cwwv")
+script = ExtResource("3_il0f0")
+light_texture = ExtResource("4_5wtn8")
+dark_texture = ExtResource("2_4cwwv")
+bw_texture = ExtResource("5_syu8n")
+metadata/_custom_type_script = "uid://cjv2yl47s303d"
+
+[node name="TextureRect" type="TextureRect" parent="MC/VBC/VBP-profile/VBC-inf/HBC-inf/ThemedTextureRect"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 108.0
+offset_bottom = 108.0
+
+[node name="ThemedTextureRect" type="TextureRect" parent="MC/VBC/VBP-profile/VBC-inf/HBC-inf/ThemedTextureRect/TextureRect"]
+layout_mode = 1
+offset_left = -8.0
+offset_top = -8.0
+offset_right = 468.0
+offset_bottom = 108.0
+texture = ExtResource("6_34bp6")
+script = ExtResource("3_il0f0")
+light_texture = ExtResource("7_4cgey")
+dark_texture = ExtResource("6_34bp6")
+bw_texture = ExtResource("8_4qp2u")
+metadata/_custom_type_script = "uid://cjv2yl47s303d"
+
+[node name="TextEdit" type="LineEdit" parent="MC/VBC/VBP-profile/VBC-inf/HBC-inf/ThemedTextureRect"]
+layout_mode = 2
+anchor_left = 0.273
+anchor_top = 0.286
+anchor_right = 0.874
+anchor_bottom = 0.719
+offset_left = -1.948
+offset_top = 11.824
+offset_right = -1.02402
+offset_bottom = 0.595993
+theme_override_styles/focus = SubResource("StyleBoxEmpty_l1agw")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_4mghy")
+theme_override_styles/normal = SubResource("StyleBoxEmpty_5ffed")
+placeholder_text = "Никнейм"
+
+[node name="MarginContainer" type="MarginContainer" parent="MC/VBC/VBP-profile/VBC-inf"]
+layout_mode = 2
+theme_override_constants/margin_left = 140
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 0
+
+[node name="ChoosePhotoButton" type="Button" parent="MC/VBC/VBP-profile/VBC-inf/MarginContainer"]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("5_qsu5w")
+theme_override_font_sizes/font_size = 23
+text = "Выбрать фото"
+
+[node name="HSeparator" type="HSeparator" parent="MC/VBC"]
+layout_mode = 2
+
+[node name="VBP-history" type="VBoxContainer" parent="MC/VBC"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history"]
+layout_mode = 2
+theme_override_constants/separation = 50
+
+[node name="None4" type="Control" parent="MC/VBC/VBP-history/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TitleLabel2" type="Label" parent="MC/VBC/VBP-history/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "История"
+label_settings = ExtResource("1_i2it1")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="MC/VBC/VBP-history/HBoxContainer" node_paths=PackedStringArray("button", "info_popup")]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+text = "?"
+flat = true
+script = ExtResource("11_5wtn8")
+button = NodePath(".")
+info_popup = NodePath("PopupPanel")
+
+[node name="PopupPanel" type="PopupPanel" parent="MC/VBC/VBP-history/HBoxContainer/Button"]
+position = Vector2i(10, 341)
+size = Vector2i(448, 63)
+visible = true
+always_on_top = true
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/HBoxContainer/Button/PopupPanel"]
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 436.0
+offset_bottom = 51.0
+text = "Победы/Поражения/Ничьи"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="SC-History" type="ScrollContainer" parent="MC/VBC/VBP-history"]
+layout_mode = 2
+size_flags_vertical = 3
+scroll_vertical = 100
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="MarginContainer" type="MarginContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="VBC-Chess" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess"]
+layout_mode = 2
+text = "Шахматы"
+label_settings = ExtResource("2_bhy3x")
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "С ботом"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None2" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "0 / 0 / 0"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "С игроком"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None2" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "0 / 0 / 0"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chess/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="VBC-Cheсkers" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers"]
+layout_mode = 2
+text = "Шашки"
+label_settings = ExtResource("2_bhy3x")
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "С ботом"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None2" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "0 / 0 / 0"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "С игроком"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None2" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "0 / 0 / 0"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Cheсkers/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="HSeparator3" type="HSeparator" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="VBC-Chepaeva" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva"]
+layout_mode = 2
+text = "Чепаева"
+label_settings = ExtResource("2_bhy3x")
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "С ботом"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None2" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "0 / 0 / 0"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "С игроком"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None2" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label2" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "0 / 0 / 0"
+label_settings = ExtResource("2_bhy3x")
+
+[node name="None3" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Chepaeva/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="HSeparator4" type="HSeparator" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="VBC-Last" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="Label" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last"]
+layout_mode = 2
+text = "Последние партии"
+label_settings = ExtResource("2_bhy3x")
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 5
+
+[node name="Panel" type="PanelContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel/HBoxContainer"]
+layout_mode = 2
+
+[node name="Game" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Режим-тип"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Enemy" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "с кем"
+label_settings = ExtResource("16_l1agw")
+
+[node name="None4" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Result" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel/HBoxContainer"]
+layout_mode = 2
+text = "итог"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Panel2" type="PanelContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel2"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel2/HBoxContainer"]
+layout_mode = 2
+
+[node name="Game" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel2/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Режим-тип"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Enemy" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel2/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "с кем"
+label_settings = ExtResource("16_l1agw")
+
+[node name="None4" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel2/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Result" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel2/HBoxContainer"]
+layout_mode = 2
+text = "итог"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Panel3" type="PanelContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel3"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel3/HBoxContainer"]
+layout_mode = 2
+
+[node name="Game" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel3/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Режим-тип"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Enemy" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel3/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "с кем"
+label_settings = ExtResource("16_l1agw")
+
+[node name="None4" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel3/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Result" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel3/HBoxContainer"]
+layout_mode = 2
+text = "итог"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Panel4" type="PanelContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel4"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel4/HBoxContainer"]
+layout_mode = 2
+
+[node name="Game" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel4/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Режим-тип"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Enemy" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel4/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "с кем"
+label_settings = ExtResource("16_l1agw")
+
+[node name="None4" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel4/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Result" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel4/HBoxContainer"]
+layout_mode = 2
+text = "итог"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Panel5" type="PanelContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel5"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel5/HBoxContainer"]
+layout_mode = 2
+
+[node name="Game" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel5/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Режим-тип"
+label_settings = ExtResource("16_l1agw")
+
+[node name="Enemy" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel5/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "с кем"
+label_settings = ExtResource("16_l1agw")
+
+[node name="None4" type="Control" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel5/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Result" type="Label" parent="MC/VBC/VBP-history/SC-History/VBoxContainer/MarginContainer/VBoxContainer/VBC-Last/VBoxContainer/Panel5/HBoxContainer"]
+layout_mode = 2
+text = "итог"
+label_settings = ExtResource("16_l1agw")
+
+[node name="MarginContainer" type="MarginContainer" parent="MC/VBC"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 0
+
+[node name="ReturnButton" type="Button" parent="MC/VBC/MarginContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("5_qsu5w")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_4cwwv")
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("16_4qp2u")]

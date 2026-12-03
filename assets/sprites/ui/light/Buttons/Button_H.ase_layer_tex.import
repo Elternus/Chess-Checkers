@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://nc5xyatixh7k"
+path="res://.godot/imported/Button_H.ase_layer_tex-1c059d16424461bec16bb66a40f17b3e.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/Buttons/Button_H.ase_layer_tex"
+dest_files=["res://.godot/imported/Button_H.ase_layer_tex-1c059d16424461bec16bb66a40f17b3e.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://8v4x8lnedru4"
+path="res://.godot/imported/ProgressBar_O.ase_layer_tex-acffe604161cbc653a7683e15a9ce720.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/dark/Other/ProgressBar_O.ase_layer_tex"
+dest_files=["res://.godot/imported/ProgressBar_O.ase_layer_tex-acffe604161cbc653a7683e15a9ce720.res"]
+
+[params]
+

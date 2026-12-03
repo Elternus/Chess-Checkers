@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://bwc0y1dtfrx00"
+path="res://.godot/imported/SpinBox_Up.ase_layer_tex-518b19cb573d67f4c820ae57eee4974b.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/light/Other/SpinBox_Up.ase_layer_tex"
+dest_files=["res://.godot/imported/SpinBox_Up.ase_layer_tex-518b19cb573d67f4c820ae57eee4974b.res"]
+
+[params]
+

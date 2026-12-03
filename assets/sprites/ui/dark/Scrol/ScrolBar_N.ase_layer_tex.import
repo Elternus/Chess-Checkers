@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://dutgnfyck8jrd"
+path="res://.godot/imported/ScrolBar_N.ase_layer_tex-894c3791350c7d52d5f201a4083d6d59.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/dark/Scrol/ScrolBar_N.ase_layer_tex"
+dest_files=["res://.godot/imported/ScrolBar_N.ase_layer_tex-894c3791350c7d52d5f201a4083d6d59.res"]
+
+[params]
+

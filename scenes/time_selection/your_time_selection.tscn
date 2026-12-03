@@ -1,0 +1,143 @@
+[gd_scene load_steps=8 format=3 uid="uid://ctv4dcy6xumma"]
+
+[ext_resource type="Script" uid="uid://bhmvf2glouitx" path="res://scripts/ui/your_time_selection.gd" id="1_gwoqt"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="1_xfr0t"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_epwlm"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_8apub"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="5_8apub"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_248xd"]
+[ext_resource type="LabelSettings" uid="uid://dmp3suryoj078" path="res://assets/fonts/label_settings2.tres" id="5_ia70n"]
+
+[node name="YourTimeSelection" type="Control" node_paths=PackedStringArray("time_slider", "time_value_label", "increment_slider", "increment_value_label", "start_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gwoqt")
+time_slider = NodePath("MarginContainer/VBoxContainer/TimeSlider")
+time_value_label = NodePath("MarginContainer/VBoxContainer/Panel/TimeValueLabel")
+increment_slider = NodePath("MarginContainer/VBoxContainer/IncrementSlider")
+increment_value_label = NodePath("MarginContainer/VBoxContainer/Panel2/IncrementValueLabel")
+start_button = NodePath("MarginContainer/VBoxContainer/StartButton")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_epwlm")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_8apub")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 35
+
+[node name="None" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Своё время"
+label_settings = ExtResource("1_xfr0t")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Стартовое время:"
+label_settings = ExtResource("5_ia70n")
+justification_flags = 35
+
+[node name="TimeSlider" type="HSlider" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+min_value = 1.0
+max_value = 180.0
+value = 10.0
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TimeValueLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -19.5
+offset_right = 0.5
+offset_bottom = 19.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = ExtResource("5_8apub")
+
+[node name="None2" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="IncrementLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Добавление времени:"
+label_settings = ExtResource("5_ia70n")
+
+[node name="IncrementSlider" type="HSlider" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+max_value = 60.0
+
+[node name="Panel2" type="Panel" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="IncrementValueLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel2"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -0.5
+offset_top = -19.5
+offset_right = 0.5
+offset_bottom = 19.5
+grow_horizontal = 2
+grow_vertical = 2
+label_settings = ExtResource("5_8apub")
+
+[node name="StartButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Старт"
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("5_248xd")]
+
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/TimeSlider" to="." method="_on_time_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/IncrementSlider" to="." method="_on_increment_slider_value_changed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

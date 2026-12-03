@@ -1,0 +1,363 @@
+[gd_scene load_steps=10 format=3 uid="uid://735n0lgko283"]
+
+[ext_resource type="Script" uid="uid://dpxyqvrjblwbr" path="res://scripts/settings/settings_menu.gd" id="1_h6son"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="1_vu5fi"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="2_1slea"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_vimye"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_p7ghj"]
+[ext_resource type="Texture2D" uid="uid://dn10bxann418q" path="res://assets/sprites/figures/System/System-Sheet.png" id="5_h6son"]
+[ext_resource type="FontFile" uid="uid://cb8vod5sx6ofx" path="res://assets/fonts/ANALOG-Regular.ttf" id="6_p7ghj"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="6_vghtj"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v1hle"]
+
+[node name="Settings" type="Control" node_paths=PackedStringArray("language_option", "theme_option", "vhs_check", "music_slider", "music_value_label", "sfx_slider", "sfx_value_label", "hints_check", "skins_option", "skin_preview_rect")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_h6son")
+language_option = NodePath("MC/VBC/ScrollContainer/VBoxContainer/HBC-language/OptionButton")
+theme_option = NodePath("MC/VBC/ScrollContainer/VBoxContainer/HBC-theme/OptionButton")
+vhs_check = NodePath("MC/VBC/ScrollContainer/VBoxContainer/HBC-vhs/CheckBox")
+music_slider = NodePath("MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music/HSlider")
+music_value_label = NodePath("MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music/HBoxContainer/ProcentsLabel")
+sfx_slider = NodePath("MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects/HSlider")
+sfx_value_label = NodePath("MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects/HBoxContainer/ProcentsLabel")
+hints_check = NodePath("MC/VBC/ScrollContainer/VBoxContainer/HBC-hints/CheckBox")
+skins_option = NodePath("MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/HBoxContainer/OptionButton")
+skin_preview_rect = NodePath("MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/MarginContainer/VBoxContainer/Panel/MarginContainer/TextureRect")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_vimye")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_p7ghj")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MC" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBC" type="VBoxContainer" parent="MC"]
+layout_mode = 2
+theme_override_constants/separation = 25
+
+[node name="None" type="Control" parent="MC/VBC"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MC/VBC"]
+layout_mode = 2
+text = "Настройки"
+label_settings = ExtResource("1_vu5fi")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MC/VBC"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="HBC-language" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="None3" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-language"]
+layout_mode = 2
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-language"]
+layout_mode = 2
+text = "Язык"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-language"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OptionButton" type="OptionButton" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-language"]
+layout_mode = 2
+selected = 0
+item_count = 2
+popup/item_0/text = "Русский"
+popup/item_0/id = 0
+popup/item_1/text = "English"
+popup/item_1/id = 1
+
+[node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-language"]
+layout_mode = 2
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBC-theme" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="None3" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-theme"]
+layout_mode = 2
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-theme"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "Тема"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-theme"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OptionButton" type="OptionButton" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-theme"]
+layout_mode = 2
+selected = 1
+item_count = 3
+popup/item_0/text = "Светлая"
+popup/item_0/id = 0
+popup/item_1/text = "Тёмная"
+popup/item_1/id = 1
+popup/item_2/text = "Монохром"
+popup/item_2/id = 2
+
+[node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-theme"]
+layout_mode = 2
+
+[node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBC-vhs" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="None3" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-vhs"]
+layout_mode = 2
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-vhs"]
+layout_mode = 2
+text = "VHS-эффект"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-vhs"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CheckBox" type="CheckBox" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-vhs"]
+custom_minimum_size = Vector2(30, 35)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+theme_override_constants/icon_max_width = 30
+flat = true
+
+[node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-vhs"]
+layout_mode = 2
+
+[node name="None6" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="MC-v_music" type="MarginContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_right = 20
+
+[node name="VBC-v_music" type="VBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_music"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music/HBoxContainer"]
+layout_mode = 2
+text = "Громкость музыки"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ProcentsLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music/HBoxContainer"]
+layout_mode = 2
+text = "100%"
+label_settings = ExtResource("2_1slea")
+
+[node name="HSlider" type="HSlider" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_music/VBC-v_music"]
+layout_mode = 2
+
+[node name="None3" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="MC-v_effects" type="MarginContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_right = 20
+
+[node name="VBC-v_effects" type="VBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects/HBoxContainer"]
+layout_mode = 2
+text = "Громкость эффектов"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ProcentsLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects/HBoxContainer"]
+layout_mode = 2
+text = "100%"
+label_settings = ExtResource("2_1slea")
+
+[node name="HSlider" type="HSlider" parent="MC/VBC/ScrollContainer/VBoxContainer/MC-v_effects/VBC-v_effects"]
+layout_mode = 2
+
+[node name="None4" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBC-hints" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="None3" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-hints"]
+layout_mode = 2
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-hints"]
+layout_mode = 2
+text = "Подсказки"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-hints"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CheckBox" type="CheckBox" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-hints"]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_vertical = 4
+size_flags_stretch_ratio = 0.0
+theme_override_constants/icon_max_width = 30
+flat = true
+
+[node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-hints"]
+layout_mode = 2
+
+[node name="None5" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBC-skins" type="VBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="None3" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/HBoxContainer"]
+layout_mode = 2
+
+[node name="TextLabel" type="Label" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/HBoxContainer"]
+layout_mode = 2
+text = "Фигуры"
+label_settings = ExtResource("2_1slea")
+
+[node name="None" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OptionButton" type="OptionButton" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/HBoxContainer"]
+layout_mode = 2
+selected = 0
+item_count = 3
+popup/item_0/text = "System"
+popup/item_0/id = 0
+popup/item_1/text = "Cream"
+popup/item_1/id = 1
+popup/item_2/text = "Glith"
+popup/item_2/id = 2
+
+[node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/HBoxContainer"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_right = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HSeparator2" type="HSeparator" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 130)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/MarginContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="TextureRect" type="TextureRect" parent="MC/VBC/ScrollContainer/VBoxContainer/VBC-skins/MarginContainer/VBoxContainer/Panel/MarginContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+texture = ExtResource("5_h6son")
+expand_mode = 5
+stretch_mode = 5
+
+[node name="MarginContainer" type="MarginContainer" parent="MC/VBC"]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 0
+
+[node name="ReturnButton" type="Button" parent="MC/VBC/MarginContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("6_p7ghj")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_v1hle")
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("6_vghtj")]
+
+[connection signal="pressed" from="MC/VBC/MarginContainer/ReturnButton" to="." method="_on_return_button_pressed"]

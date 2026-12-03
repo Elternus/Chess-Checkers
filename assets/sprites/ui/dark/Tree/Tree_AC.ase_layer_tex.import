@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://17vl1ulwbjni"
+path="res://.godot/imported/Tree_AC.ase_layer_tex-cdd90dbd3b7f247e18ce7038a76fc7ff.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/dark/Tree/Tree_AC.ase_layer_tex"
+dest_files=["res://.godot/imported/Tree_AC.ase_layer_tex-cdd90dbd3b7f247e18ce7038a76fc7ff.res"]
+
+[params]
+

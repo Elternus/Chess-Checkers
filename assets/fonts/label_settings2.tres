@@ -1,0 +1,10 @@
+[gd_resource type="LabelSettings" script_class="ThemedLabelSettings" load_steps=2 format=3 uid="uid://dmp3suryoj078"]
+
+[ext_resource type="Script" uid="uid://nt7wosxxxem7" path="res://scripts/settings/themed_label_settings.gd" id="1_4h8t0"]
+
+[resource]
+font_size = 32
+script = ExtResource("1_4h8t0")
+font_color_index = 0
+shadow_color_index = 4
+metadata/_custom_type_script = "uid://nt7wosxxxem7"
