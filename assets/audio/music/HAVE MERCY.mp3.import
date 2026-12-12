@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://nq3clrs04nyi"
+path="res://.godot/imported/HAVE MERCY.mp3-0a1749cfc05dfe31cacf581ed033a083.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/music/HAVE MERCY.mp3"
+dest_files=["res://.godot/imported/HAVE MERCY.mp3-0a1749cfc05dfe31cacf581ed033a083.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

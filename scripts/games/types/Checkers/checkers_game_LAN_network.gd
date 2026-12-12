@@ -405,6 +405,7 @@ func get_checker_animation(is_white: bool, is_king: bool, sprite: AnimatedSprite
 ## Начинает партию: с анимацией выбора первого хода или сразу.
 func begin_game(play_intro: bool) -> void:
 	if play_intro:
+		AudioManager.play("game_start")
 		start_intro()
 		return
 	set_board_enabled(not game_over)
@@ -634,6 +635,15 @@ func perform_move(move: Dictionary) -> void:
 	selected_prefix.clear()
 
 	var undo: Dictionary = rules.apply_move(move)
+	var captured_count: int = (undo.get("captured", []) as Array).size()
+	if captured_count > 1:
+		AudioManager.play("multi_capture")
+	elif captured_count == 1:
+		AudioManager.play("capture")
+	else:
+		AudioManager.play("move")
+	if bool(undo.get("promoted", false)):
+		AudioManager.play("promotion")
 	last_from = int(move["from"])
 	last_to = int((move["path"] as Array).back())
 	refresh_highlights()
@@ -924,6 +934,7 @@ func apply_state(state: Dictionary) -> void:
 func finish_game(result: String, winner: String = "draw") -> void:
 	if game_over:
 		return
+	AudioManager.play("game_end")
 	game_over = true
 	game_result = result
 	game_winner = winner

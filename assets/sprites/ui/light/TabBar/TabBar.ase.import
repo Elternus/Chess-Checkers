@@ -20,5 +20,5 @@ sheet/trim_cels=false
 sheet/sheet_type="packed"
 sheet/sheet_columns=12
 sheet/frame_padding=0
-sheet/scale=1
+sheet/scale=4
 output/layers_resources_folder=""

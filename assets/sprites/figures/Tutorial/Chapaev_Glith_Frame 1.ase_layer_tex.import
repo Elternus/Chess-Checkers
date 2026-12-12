@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://mj0221do2u8e"
+path="res://.godot/imported/Chapaev_Glith_Frame 1.ase_layer_tex-beeecf5606325d9842d48238e5b1475d.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/Chapaev_Glith_Frame 1.ase_layer_tex"
+dest_files=["res://.godot/imported/Chapaev_Glith_Frame 1.ase_layer_tex-beeecf5606325d9842d48238e5b1475d.res"]
+
+[params]
+

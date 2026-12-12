@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://dn0sxlsnnq62k"
+path="res://.godot/imported/Chapaev_System_Frame 1.ase_layer_tex-684b5d307e78a910057600389431f28e.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/Chapaev_System_Frame 1.ase_layer_tex"
+dest_files=["res://.godot/imported/Chapaev_System_Frame 1.ase_layer_tex-684b5d307e78a910057600389431f28e.res"]
+
+[params]
+

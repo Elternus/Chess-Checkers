@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://wjbhvm3livji"
+path="res://.godot/imported/d823f956c3fea04 (online-audio-converter.com).wav-f3e692b24b6f140655283e8cc1571291.sample"
+
+[deps]
+
+source_file="res://assets/audio/sfx/d823f956c3fea04 (online-audio-converter.com).wav"
+dest_files=["res://.godot/imported/d823f956c3fea04 (online-audio-converter.com).wav-f3e692b24b6f140655283e8cc1571291.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

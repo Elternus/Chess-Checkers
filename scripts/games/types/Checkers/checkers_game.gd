@@ -274,6 +274,7 @@ func get_checker_animation(is_white: bool, is_king: bool, sprite: AnimatedSprite
 # ---------------------------------------------------------------- начало партии
 
 func start_new_game(play_intro: bool) -> void:
+	AudioManager.play("game_start")
 	generation += 1
 	var current_generation: int = generation
 
@@ -428,6 +429,15 @@ func perform_move(move: Dictionary) -> void:
 
 	# Логика обновляется сразу, анимация только догоняет.
 	var undo: Dictionary = rules.apply_move(move)
+	var captured_count: int = (undo.get("captured", []) as Array).size()
+	if captured_count > 1:
+		AudioManager.play("multi_capture")
+	elif captured_count == 1:
+		AudioManager.play("capture")
+	else:
+		AudioManager.play("move")
+	if bool(undo.get("promoted", false)):
+		AudioManager.play("promotion")
 	last_from = int(move["from"])
 	last_to = int((move["path"] as Array).back())
 	refresh_highlights()
@@ -519,6 +529,7 @@ func after_move() -> void:
 
 ## Итог партии. Статистика в профиль здесь не пишется (как и в шахматах на одном устройстве).
 func finish_game(text: String) -> void:
+	AudioManager.play("game_end")
 	game_over = true
 	status_label.text = text
 	set_board_enabled(false)

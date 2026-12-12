@@ -1,11 +1,10 @@
-D:/C&C/cnc/assets/sprites/figures/System
-D:/C&C/cnc/assets/sprites/figures/Glith
-D:/C&C/cnc/assets/sprites/figures/Cream
-D:/C&C/cnc/assets/sprites/animation
-res://resources/shaders
-res://scripts/autoload
-res://scenes/games/chess
+res://scenes/music
+D:/C&C/C&C/cnc-B/assets/sprites/figures/Boses
+D:/C&C/C&C/cnc-B/assets/sprites/animation
 res://assets/fonts
+res://scripts/autoload
+res://resources/shaders
+res://scenes/games/chess
 res://scenes/waiting_room
 res://scenes/time_selection
 res://scenes/game_selection
@@ -20,4 +19,3 @@ res://scenes/color_selection
 res://scenes/games
 res://scenes/difficulty_selection
 res://scenes/main
-res://assets/audio

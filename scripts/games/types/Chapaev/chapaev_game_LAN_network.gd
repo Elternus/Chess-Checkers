@@ -85,11 +85,23 @@ func _ready() -> void:
 
 
 func is_client() -> bool:
-	return network_game and not multiplayer.is_server()
+	if not network_game:
+		return false
+
+	if multiplayer.multiplayer_peer == null:
+		return false
+
+	return not multiplayer.is_server()
 
 
 func is_host() -> bool:
-	return not network_game or multiplayer.is_server()
+	if not network_game:
+		return true
+
+	if multiplayer.multiplayer_peer == null:
+		return false
+
+	return multiplayer.is_server()
 
 
 ## Играет ли белыми ЭТО устройство.
@@ -203,11 +215,13 @@ func on_turn_ready() -> void:
 
 
 func on_piece_fallen(piece: ChapaevPiece) -> void:
+	AudioManager.play("piece_fly")
 	if network_game and multiplayer.is_server() and game_started:
 		rpc("rpc_piece_fallen", piece.piece_id)
 
 
 func _on_piece_flipped(piece: ChapaevPiece) -> void:
+	AudioManager.play("flip")
 	if network_game and multiplayer.is_server() and game_started:
 		rpc("rpc_piece_flipped", piece.piece_id)
 
@@ -239,6 +253,67 @@ func launch_piece(piece: ChapaevPiece, pull: Vector2) -> void:
 func finish_game(white_count: int, black_count: int) -> void:
 	super.finish_game(white_count, black_count)
 	send_state(false)
+
+
+## Проверяет достижение «Последний переворот» по итогам переворотов раунда.
+## Хост считает результат один раз и передаёт количество шашек клиенту,
+## чтобы каждый игрок проверил достижение для своего локального цвета.
+func on_round_resolved(
+	white_before_flips: int,
+	black_before_flips: int,
+	white_after_flips: int,
+	black_after_flips: int
+) -> void:
+	_check_last_flip_win_for_local_player(
+		white_before_flips,
+		black_before_flips,
+		white_after_flips,
+		black_after_flips
+	)
+
+	if network_game and multiplayer.is_server() and game_started:
+		rpc(
+			"rpc_check_last_flip_win",
+			white_before_flips,
+			black_before_flips,
+			white_after_flips,
+			black_after_flips
+		)
+
+
+func _check_last_flip_win_for_local_player(
+	white_before_flips: int,
+	black_before_flips: int,
+	white_after_flips: int,
+	black_after_flips: int
+) -> void:
+	var player_is_white: bool = local_is_white()
+	var player_before: int = white_before_flips if player_is_white else black_before_flips
+	var enemy_before: int = black_before_flips if player_is_white else white_before_flips
+	var player_after: int = white_after_flips if player_is_white else black_after_flips
+	var enemy_after: int = black_after_flips if player_is_white else white_after_flips
+
+	# До переворота у игрока не было шашек, у соперника оставалась одна.
+	# После последнего переворота эта шашка перешла к игроку.
+	if player_before == 0 and enemy_before == 1 and player_after == 1 and enemy_after == 0:
+		GameData.unlock_achievement("chapaev_last_flip_win")
+
+
+@rpc("authority", "call_remote", "reliable")
+func rpc_check_last_flip_win(
+	white_before_flips: int,
+	black_before_flips: int,
+	white_after_flips: int,
+	black_after_flips: int
+) -> void:
+	if multiplayer.is_server():
+		return
+	_check_last_flip_win_for_local_player(
+		white_before_flips,
+		black_before_flips,
+		white_after_flips,
+		black_after_flips
+	)
 
 
 ## Итог партии (classic) или всей серии (competitive).
@@ -639,11 +714,20 @@ func _on_peer_disconnected(peer_id: int) -> void:
 
 
 func _on_server_disconnected_game() -> void:
+	print("Хост отключился. Клиент остаётся на игровом поле.")
+
 	match_over = true
+	game_started = false
 	state = State.GAME_OVER
 	generation += 1
+
 	hide_aim()
 	aim_piece = null
+
+	for p in pieces:
+		p.linear_velocity = Vector2.ZERO
+		p.freeze = true
+
 	status_label.text = "Хост покинул партию!\nПартия завершена"
 
 

@@ -1,0 +1,157 @@
+[gd_scene load_steps=26 format=3 uid="uid://bxfmy0rv41spl"]
+
+[ext_resource type="Script" uid="uid://6li6567jb0tb" path="res://scripts/music/music.gd" id="1_15ksh"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_ivrr4"]
+[ext_resource type="Script" uid="uid://dhmkiexbterji" path="res://scripts/music/MusicData.gd" id="2_kfo6w"]
+[ext_resource type="AudioStream" uid="uid://coytxkxfsu0hh" path="res://assets/audio/music/background_music.mp3" id="3_btqyr"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_lnlto"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="4_soxh5"]
+[ext_resource type="AudioStream" uid="uid://b42m8ksbv2skf" path="res://assets/audio/music/Cataclysm.mp3" id="4_vy3w7"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_2587g"]
+[ext_resource type="AudioStream" uid="uid://sxl6bggheln1" path="res://assets/audio/music/DECISIVE BATTLE.mp3" id="5_w564o"]
+[ext_resource type="AudioStream" uid="uid://nq3clrs04nyi" path="res://assets/audio/music/HAVE MERCY.mp3" id="6_mobni"]
+[ext_resource type="AudioStream" uid="uid://cehs8lfskxq3b" path="res://assets/audio/music/PYROLYSE.mp3" id="7_g1r68"]
+[ext_resource type="AudioStream" uid="uid://blh8d7tsl7i0f" path="res://assets/audio/music/VERDALI.mp3" id="8_5wc4c"]
+[ext_resource type="AudioStream" uid="uid://m50v5cxwsc3s" path="res://assets/audio/music/RJ Pasin - Full Moon ULTRAKILL REMIX (online-audio-converter.com).mp3" id="9_6nnnw"]
+[ext_resource type="AudioStream" uid="uid://cnsgcwcpb7xl6" path="res://assets/audio/music/Ultimatus Fraudulentia ULTRAKILL Fraud Fan OST (online-audio-converter.com).mp3" id="10_mp130"]
+[ext_resource type="LabelSettings" uid="uid://dmp3suryoj078" path="res://assets/fonts/label_settings2.tres" id="11_vy3w7"]
+[ext_resource type="PackedScene" uid="uid://06mqn1gh5pnc" path="res://scenes/music/MusicPlayer.tscn" id="11_w564o"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="12_w564o"]
+
+[sub_resource type="Resource" id="Resource_6b56m"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("3_btqyr")
+title = "Relax"
+author = "NNM"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_vsrav"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("4_vy3w7")
+title = "Cataclysm"
+author = "by vesurion"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_8ixfm"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("5_w564o")
+title = "Decisive battle"
+author = "by AZALI"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_sf0w7"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("6_mobni")
+title = "Have mercy"
+author = "by Jade Makes Music"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_836r7"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("7_g1r68")
+title = "Pyrolyse"
+author = "by vesurion"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_ft65v"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("8_5wc4c")
+title = "Verdali"
+author = "by Fubuni"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_vdaeu"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("9_6nnnw")
+title = "Full Moon"
+author = "by FarhanMelukis"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[sub_resource type="Resource" id="Resource_3jdgy"]
+script = ExtResource("2_kfo6w")
+music = ExtResource("10_mp130")
+title = "Ultimatus Fraudulentia"
+author = "by FarhanMelukis"
+metadata/_custom_type_script = "uid://dhmkiexbterji"
+
+[node name="Music" type="Control" node_paths=PackedStringArray("music_container")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_15ksh")
+music_list = Array[ExtResource("2_kfo6w")]([SubResource("Resource_6b56m"), SubResource("Resource_vsrav"), SubResource("Resource_8ixfm"), SubResource("Resource_sf0w7"), SubResource("Resource_836r7"), SubResource("Resource_ft65v"), SubResource("Resource_vdaeu"), SubResource("Resource_3jdgy")])
+player_scene = ExtResource("11_w564o")
+music_container = NodePath("MarginContainer2/VBoxContainer/ScrollContainer/VBoxContainer")
+title_label_settings = ExtResource("11_vy3w7")
+author_label_settings = ExtResource("12_w564o")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_ivrr4")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_lnlto")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="None2" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+text = "Музыка"
+label_settings = ExtResource("4_soxh5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="None3" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="ReturnButton" type="Button" parent="MarginContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Назад"
+
+[node name="None" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="Panel-VHS" parent="." instance=ExtResource("5_2587g")]
+
+[connection signal="pressed" from="MarginContainer2/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

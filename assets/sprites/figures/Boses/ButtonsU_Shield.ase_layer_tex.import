@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://bhai1iarqoj32"
+path="res://.godot/imported/ButtonsU_Shield.ase_layer_tex-edea5be13deead24d1bcab43a9d0967c.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Boses/ButtonsU_Shield.ase_layer_tex"
+dest_files=["res://.godot/imported/ButtonsU_Shield.ase_layer_tex-edea5be13deead24d1bcab43a9d0967c.res"]
+
+[params]
+

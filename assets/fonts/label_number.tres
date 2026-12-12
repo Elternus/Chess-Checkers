@@ -1,0 +1,10 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://bjr1ykpeubg6m"]
+
+[ext_resource type="FontFile" uid="uid://cb8vod5sx6ofx" path="res://assets/fonts/ANALOG-Regular.ttf" id="1_vbafn"]
+
+[resource]
+font = ExtResource("1_vbafn")
+font_size = 26
+font_color = Color(0.9, 0.171, 0.171, 1)
+shadow_color = Color(0.26, 0.0494, 0.0494, 1)
+shadow_offset = Vector2(-4, 0)

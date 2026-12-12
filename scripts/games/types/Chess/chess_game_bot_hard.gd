@@ -331,6 +331,7 @@ func _ready() -> void:
 		set_classic_back_rank()
 	saved_initial_back_rank = initial_back_rank.duplicate()
 
+	AudioManager.play("game_start")
 	setup_interface()
 	setup_opponent_card()
 	create_board()
@@ -783,6 +784,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	
 	# Проверяем правила движения фигуры.
 	if not is_en_passant_capture and not is_valid_move(from_cell, to_cell, piece):
+		AudioManager.play("error")
 		return
 
 	var target_piece := get_piece_in_cell(to_cell)
@@ -790,6 +792,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	# Короля нельзя срубить: партия должна завершаться матом.
 	if target_piece != null:
 		if target_piece.get_meta("piece_type", "") == "Король":
+			AudioManager.play("error")
 			return
 
 	# Временно убираем взятую фигуру.
@@ -993,6 +996,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	)
 	
 	# Передаём ход противнику.
+	AudioManager.play("capture" if is_capture else "move")
 	white_turn = not white_turn
 	
 	if register_position():
@@ -1015,6 +1019,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 
 
 func perform_castling_with_animation(is_white: bool, kingside: bool) -> void:
+	AudioManager.play("castle")
 	var castling_generation := board_generation
 	var row := 7 if is_white else 0
 	var king_from := get_cell_at(row, get_king_start_column(is_white))
@@ -1420,11 +1425,39 @@ func get_cell_at(row: int, column: int) -> Button:
 	return board_cells[cell_index]
 
 
-func find_king(is_white: bool) -> Button:
-	if is_white:
-		return white_king_cell
 
-	return black_king_cell
+func find_king(is_white: bool) -> Button:
+
+	# Используем сохранённую клетку, если она ещё действительна
+	# и принадлежит текущей доске.
+	var king_cell: Button = white_king_cell if is_white else black_king_cell
+
+	if (
+		is_instance_valid(king_cell)
+		and king_cell.is_inside_tree()
+	):
+		return king_cell
+
+	# Если старая клетка уничтожена или удалена,
+	# ищем короля на новой доске.
+	for cell in board_cells:
+
+		if not is_instance_valid(cell):
+			continue
+
+		var piece := get_piece_in_cell(cell)
+
+		if piece == null or not is_instance_valid(piece):
+			continue
+
+		if (
+			piece.get_meta("piece_type", "") == "Король"
+			and is_white_piece(piece) == is_white
+		):
+			return cell
+
+	return null
+
 
 func is_king_in_check(is_white: bool) -> bool:
 	var king_cell := find_king(is_white)
@@ -1882,6 +1915,7 @@ func setup_promotion_dialog() -> void:
 func _on_promotion_choice(piece_name: String) -> void:
 	if promotion_pending_piece == null:
 		return
+	AudioManager.play("promotion")
 
 	var animation_name := piece_name
 
@@ -3678,15 +3712,15 @@ func quiescence_search(
 	beta: int,
 	depth: int
 ) -> int:
+	var maximizing := white_turn == bot_is_white
+	var in_check := is_king_in_check(white_turn)
+	
 	# Ограничиваем суммарное число узлов QS за один поиск хода.
 	# Глубина тихого поиска при этом не меняется.
-	if quiescence_nodes >= QUIESCENCE_NODE_LIMIT:
+	if quiescence_nodes >= QUIESCENCE_NODE_LIMIT and not in_check:
 		return evaluate_position()
 
 	quiescence_nodes += 1
-
-	var maximizing := white_turn == bot_is_white
-	var in_check := is_king_in_check(white_turn)
 
 	# Ограничиваем дополнительную глубину поиска.
 	if depth <= -2 and not in_check:
@@ -4456,13 +4490,23 @@ func get_stats_mode() -> String:
 ## записывает итог в профиль (один раз за партию).
 ##   winner — "white", "black" или "draw"
 func finish_game(result_text: String, winner: String = "draw") -> void:
-	status_label.text = result_text
-	set_board_enabled(false)
- 
 	if stats_recorded:
 		return
 	stats_recorded = true
- 
+	if result_text.begins_with("Мат!"):
+		AudioManager.play("checkmate")
+	elif result_text.begins_with("Пат!"):
+		AudioManager.play("stalemate")
+	else:
+		AudioManager.play("game_end")
+
+	status_label.text = result_text
+	set_board_enabled(false)
+
+	# Выдаём достижение один раз и после завершения текущего вызова.
+	if result_text.begins_with("Мат!") and (winner == "white" or winner == "black"):
+		GameData.call_deferred("try_unlock_rook_checkmate", board, winner == "white")
+
 	var player_is_white: bool = not bot_is_white
 	var outcome := "draw"
 	if winner == "white" or winner == "black":

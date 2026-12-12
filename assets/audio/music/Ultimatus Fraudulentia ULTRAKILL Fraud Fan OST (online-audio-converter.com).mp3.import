@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnsgcwcpb7xl6"
+path="res://.godot/imported/Ultimatus Fraudulentia ULTRAKILL Fraud Fan OST (online-audio-converter.com).mp3-38928d946cf907d3bca4ba9c051d5c74.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/music/Ultimatus Fraudulentia ULTRAKILL Fraud Fan OST (online-audio-converter.com).mp3"
+dest_files=["res://.godot/imported/Ultimatus Fraudulentia ULTRAKILL Fraud Fan OST (online-audio-converter.com).mp3-38928d946cf907d3bca4ba9c051d5c74.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

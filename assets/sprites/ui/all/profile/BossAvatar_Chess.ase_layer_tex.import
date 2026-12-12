@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://b52cg10j0dp5y"
+path="res://.godot/imported/BossAvatar_Chess.ase_layer_tex-57dbd3b072e666478889e397f4950c08.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/BossAvatar_Chess.ase_layer_tex"
+dest_files=["res://.godot/imported/BossAvatar_Chess.ase_layer_tex-57dbd3b072e666478889e397f4950c08.res"]
+
+[params]
+

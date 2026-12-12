@@ -1,0 +1,1985 @@
+[gd_scene load_steps=41 format=3 uid="uid://b7iavevcj187v"]
+
+[ext_resource type="Script" uid="uid://b17prp5k7anmk" path="res://scripts/tutorial/return_to_totorial_button_.gd" id="1_4dcq1"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="2_ln73n"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="3_4ayxs"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="4_jwire"]
+[ext_resource type="Script" uid="uid://dq83hduqdvasg" path="res://scripts/tutorial/boss_tutorial_tabs.gd" id="4_ln73n"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="5_q3lxf"]
+[ext_resource type="Texture2D" uid="uid://b52cg10j0dp5y" path="res://assets/sprites/ui/all/profile/BossAvatar_Chess.ase_layer_tex" id="6_4ayxs"]
+[ext_resource type="Texture2D" uid="uid://b44bvyegq2a5q" path="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 6.ase_layer_tex" id="8_it6ws"]
+[ext_resource type="Texture2D" uid="uid://iequch1eiqkn" path="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 5.ase_layer_tex" id="9_hvp5b"]
+[ext_resource type="Texture2D" uid="uid://f7dhgawwglb0" path="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 3.ase_layer_tex" id="10_b8k5w"]
+[ext_resource type="Texture2D" uid="uid://ddd0ucbt8t63p" path="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 4.ase_layer_tex" id="11_ksy3g"]
+[ext_resource type="Texture2D" uid="uid://bsqdrb4gvchxe" path="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 2.ase_layer_tex" id="12_y747e"]
+[ext_resource type="Texture2D" uid="uid://qobqclbcu0w2" path="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 1.ase_layer_tex" id="13_it6ws"]
+[ext_resource type="Texture2D" uid="uid://djcx88dd5k2r0" path="res://assets/sprites/ui/all/profile/BossAvatar_Checkers.ase_layer_tex" id="14_hvp5b"]
+[ext_resource type="Texture2D" uid="uid://dl0xabgm3w5bk" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 7.ase_layer_tex" id="15_b8k5w"]
+[ext_resource type="Texture2D" uid="uid://bhaatqxuw4ywr" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 4.ase_layer_tex" id="16_bmug7"]
+[ext_resource type="Texture2D" uid="uid://bk7wdrirodtof" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 5.ase_layer_tex" id="16_nywnw"]
+[ext_resource type="Texture2D" uid="uid://cvycwk0wtgsdb" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 6.ase_layer_tex" id="17_7tx7k"]
+[ext_resource type="Texture2D" uid="uid://c6xrhx4n5tj35" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 2.ase_layer_tex" id="18_0eh24"]
+[ext_resource type="Texture2D" uid="uid://p6oshhugpu31" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 3.ase_layer_tex" id="19_xbndj"]
+[ext_resource type="Texture2D" uid="uid://j08mg0y8g6kp" path="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 1.ase_layer_tex" id="20_slmae"]
+[ext_resource type="Texture2D" uid="uid://csqn03fgybvy8" path="res://assets/sprites/figures/Boses/ButtonsU_Arrow.ase_layer_tex" id="22_twit1"]
+[ext_resource type="Texture2D" uid="uid://bhai1iarqoj32" path="res://assets/sprites/figures/Boses/ButtonsU_Shield.ase_layer_tex" id="23_aviv2"]
+[ext_resource type="Texture2D" uid="uid://bu3k2i60ut5is" path="res://assets/sprites/figures/Boses/ButtonsU_Sword.ase_layer_tex" id="24_ap3nf"]
+[ext_resource type="Texture2D" uid="uid://sc6pqtmjq5c2" path="res://assets/sprites/ui/all/profile/BossAvatar_Chapaev.ase_layer_tex" id="25_ddc2q"]
+[ext_resource type="Texture2D" uid="uid://nbg78ptt4hjh" path="res://assets/sprites/figures/Boses/FightIcons_-1.ase_layer_tex" id="26_o7bna"]
+[ext_resource type="Texture2D" uid="uid://cxywoi5enwcq7" path="res://assets/sprites/figures/Boses/FightIcons_0.ase_layer_tex" id="27_pin5m"]
+[ext_resource type="Texture2D" uid="uid://c34rpek8n5ymd" path="res://assets/sprites/figures/Boses/FightIcons_1.ase_layer_tex" id="28_choa0"]
+[ext_resource type="Texture2D" uid="uid://cvibegcf6s7gf" path="res://assets/sprites/figures/Boses/FightIcons_2.ase_layer_tex" id="29_8h5fi"]
+[ext_resource type="Texture2D" uid="uid://h54d222spxjc" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 1.ase_layer_tex" id="30_4dcq1"]
+[ext_resource type="Texture2D" uid="uid://bj2vrjdpcqtxn" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 10.ase_layer_tex" id="31_ln73n"]
+[ext_resource type="Texture2D" uid="uid://e0gesygmn4k7" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 3.ase_layer_tex" id="32_4ayxs"]
+[ext_resource type="Texture2D" uid="uid://dwxhky3v4hb4u" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 5.ase_layer_tex" id="33_jwire"]
+[ext_resource type="Texture2D" uid="uid://dcgujvkm1ar8n" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 7.ase_layer_tex" id="34_q3lxf"]
+[ext_resource type="Texture2D" uid="uid://bu1sae4wnje57" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 8.ase_layer_tex" id="35_du0lg"]
+[ext_resource type="Texture2D" uid="uid://s45regpqfpv4" path="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 9.ase_layer_tex" id="36_l8t7c"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="41_ms0i0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pf640"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gu82v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_plaea"]
+
+[node name="TutirialVariantSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4dcq1")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("2_ln73n")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_4ayxs")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="None2" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Шахматы"
+label_settings = ExtResource("4_jwire")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 25
+tab_alignment = 1
+current_tab = 0
+drag_to_rearrange_enabled = true
+script = ExtResource("4_ln73n")
+
+[node name="Теневой орден" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("6_4ayxs")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Теневой орден"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "«Туман не прощает тех, кто смотрит под ноги.»"
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Правила"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Это шахматы с изменёнными правилами. Вы играете белыми и ходите первым.
+> Шахов и матов нет. Рубится любая фигура, в том числе король.
+> Вы проигрываете, если срублен ваш король или у вас не осталось ходов.
+> Вы побеждаете, если срублены обе главные фигуры Ордена: Магистр и Знаменосец.
+> Рокировка доступна только вам. Превращение пешки работает как обычно.
+> Если 50 ходов подряд нет ни взятий, ни ходов пешек и туркополов, Орден отступает: ничья."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Переход ко второй фазе"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Когда на доске остаётся только одна главная фигура Ордена (вы срубили Магистра или Знаменосца), начинается вторая фаза.
+> Ходы останавливаются на 5 секунд, меняется музыка, доска постепенно темнеет.
+> Накрывает туман. Вы видите только свои фигуры и клетки, на которые они могут пойти или напасть. Скользящие фигуры (ладья, слон, ферзь) видят до первой фигуры на пути.
+> Фигуры врага в тумане скрыты. Орден тоже не видит вас насквозь: он помнит только последние известные позиции ваших фигур.
+>Король с патронами дополнительно видит зону выстрела."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Особенности фигур врага"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("8_it6ws")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Магистр"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Главная фигура. Ходит как король, но может шагнуть и на 2 клетки, если клетка между пустая."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("9_hvp5b")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+text = "Знаменосец"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Вторая главная фигура. Ходит ровно на 2 клетки вверх, вниз, влево или вправо. Перепрыгивает через фигуры."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("10_b8k5w")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer"]
+layout_mode = 2
+text = "Рыцарь"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Ходит как ладья и ещё на 1 клетку по диагонали."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("11_ksy3g")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer"]
+layout_mode = 2
+text = "Командор"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Ходит как слон и ещё на 1 клетку по прямой."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("12_y747e")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer"]
+layout_mode = 2
+text = "Ястреб"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Прыгает на 2 или 3 клетки по прямой и на 2 по диагонали. Перепрыгивает через фигуры."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("13_it6ws")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6/HBoxContainer"]
+layout_mode = 2
+text = "Туркопол"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Заменяет пешку. Ходит по диагонали вперёд на пустую клетку, а рубит прямо перед собой. С начального ряда может уйти по диагонали на 2 клетки. Дойдя до края доски, превращается в Рыцаря или Командора."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Способности короля"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Теневой орден/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "У вашего короля есть два особых умения.
+
+> Ход потерянной фигуры. Король может один раз сходить так, как ходила последняя потерянная вами фигура (на расстояние больше одного шага). После хода способность тратится. Какая фигура сейчас доступна, видно у индикатора последней потери. Обычные шаги короля способность не тратят.
+
+> Дробовик. У короля 2 патрона. Чтобы переключиться на выстрел, удерживайте короля около секунды. Выстрел бьёт в любом из 8 направлений на 1–2 клетки и поражает первую фигуру Ордена на пути. Король остаётся на месте, но выстрел занимает ход. Оставшиеся патроны показаны рядом с доской."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="Железный легион" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("14_hvp5b")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Железный легион"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "«Железо не знает усталости. Железо знает приказ.»"
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Правила"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Это русские шашки с особыми фигурами у соперника. Вы играете белыми и ходите первым.
+> Бить обязательно, но не обязательно бить как можно больше.
+> Простые шашки бьют и назад. Дамка ходит и бьёт на любое расстояние.
+> Побитые шашки снимаются только после окончания хода (турецкий удар).
+> У Ордена есть резерв: 6 шашек. Каждые 4 хода Ордена новая шашка выходит на свободную тёмную клетку верхнего ряда.
+> Победа: у Ордена не осталось шашек и резерва, или у него нет ходов при пустом резерве.
+> Поражение: у вас не осталось шашек или ходов, или Знамя дошло до последнего ряда.
+> Ничья: позиция повторилась 3 раза, либо (когда резерв уже пуст) 15 ходов подряд без взятий и ходов простых шашек."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Переход ко второй фазе"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Вторая фаза начинается, когда вы срубили Знамя.
+> Появляется сообщение «Знамя пало!», на 5 секунд ходы останавливаются, меняется музыка.
+> Баллиста стреляет в 2 раза чаще: раз в 3 хода Ордена вместо 6.
+> Резерв выходит в 2 раза чаще: раз в 2 хода вместо 4.
+> Сильнее всего это ощущается, если Баллиста уцелела. Поэтому думайте, в какой момент рубить Знамя."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Особенности фигур врага"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer/Panel"]
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("15_b8k5w")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("16_bmug7")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Легионер"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Обычная шашка Ордена. Доходя до вашего края, становится дамкой."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("16_nywnw")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+text = "Щитоносец"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Нельзя срубить ударом спереди (когда вы бьёте вперёд, вверх по доске). Рубить его можно только ударом назад или после приказа «Пробой»."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("17_7tx7k")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer"]
+layout_mode = 2
+text = "Центурион"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Дамка, которая ходит только на 1 клетку по диагонали в любую сторону, в том числе назад. Не превращается."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer/Panel"]
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer/Panel/HBoxContainer2"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("18_0eh24")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer/Panel/HBoxContainer2"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("20_slmae")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer"]
+layout_mode = 2
+text = "Баллиста"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Не двигается. Раз в несколько ходов она отмечает одну из ваших шашек (чаще всего самую продвинутую или дамку). В начале следующего хода Ордена шашка на отмеченной клетке погибает. Отмеченную шашку можно увести с клетки или защитить «Бастионом». Баллисту можно срубить, если рядом нет Знамени."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("19_xbndj")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer"]
+layout_mode = 2
+text = "Знамя"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Ходит как простая шашка. Все шашки Ордена вплотную к нему (по диагонали) неуязвимы. Если Знамя дойдёт до вашего последнего ряда, вы проиграете. Срубленное Знамя запускает вторую фазу."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Приказы"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "У вас три приказа, каждый можно использовать по 2 раза за бой. Кнопки приказов — рядом с доской, на них показано, сколько раз приказ ещё доступен."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer6/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer6/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("22_twit1")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer6/HBoxContainer"]
+layout_mode = 2
+text = "Рывок"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Выбранная шашка идёт на 2 клетки по диагонали вперёд через пустую клетку. Тратит ваш ход. Недоступен, пока есть обязательное взятие."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer7"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer7/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer7/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("23_aviv2")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer7/HBoxContainer"]
+layout_mode = 2
+text = "Бастион"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer7"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Выберите свою шашку: её нельзя срубить и убить выстрелом Баллисты в течение 2 следующих ходов Ордена. Тратит ваш ход. Недоступен, пока есть обязательное взятие."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer8" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer8"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer8/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer8/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("24_ap3nf")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer8/HBoxContainer"]
+layout_mode = 2
+text = "Пробой"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Железный легион/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/VBoxContainer8"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "На этот ход вы можете рубить Щитоносца в лоб. Если передумали, нажмите ещё раз до хода: приказ вернётся."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="Алый батальон" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+texture = ExtResource("25_ddc2q")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "Алый батальон"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer"]
+layout_mode = 2
+text = "«За каждым залпом стоит приказ императора»"
+autowrap_mode = 3
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Правила"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Бой состоит из 5 фаз. Проигрыш в любой фазе — проигрыш во всей битве.
+> Основа — обычный чапаев: оттяните шашку и отпустите, чтобы ударить. Коротким нажатием шашка создаёт ударную волну. Шашки, упавшие за край, выбывают. Сильным ударом шашку можно  перевернуть. Перевёрнутая шашка переходит на сторону противника.
+> Ходы идут по очереди, а не по правилу «бьёшь, пока выбиваешь». Вы бьёте 2 раза подряд, босс — 1 раз (или 2, если на поле майор, лорд-командующий или император).
+> Победа в фазе: выбить или перевернуть все шашки босса.
+> Победа в битве: выбить императора в 5-й фазе.
+> Поражение: у вас не осталось шашек, пока у босса есть шашки.
+> Если в последней фазе не остаётся шашек ни у кого, это ничья."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Перенос шашек между 
+фазами"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Расстановка зависит от того, сколько шашек у вас осталось:
+> больше 8 — лишние становятся во второй ряд (максимум 12), сначала переносятся обычные шашки, затем пленные;
+> ровно 8 — без изменений;
+> меньше 8 — вам добавляют +3 шашки, но не больше 8;
+если не осталось шашек ни у вас, ни у босса, следующая фаза начинается с 2 шашками."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Боевой дух"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel"]
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+texture = ExtResource("26_o7bna")
+expand_mode = 1
+
+[node name="Control3" type="Control" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+texture = ExtResource("27_pin5m")
+expand_mode = 1
+
+[node name="Control" type="Control" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+texture = ExtResource("28_choa0")
+expand_mode = 1
+
+[node name="Control2" type="Control" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+custom_minimum_size = Vector2(90, 90)
+layout_mode = 2
+texture = ExtResource("29_8h5fi")
+expand_mode = 1
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "У босса есть шкала боевого духа с иконкой состояния. Чем он выше, тем труднее оттолкнуть и перевернуть шашки босса и тем точнее бьёт бот. При очень высоком духе шашки босса вообще не переворачиваются.
+
+Дух растёт:  за каждые 2 хода босса, за каждую выбитую вашу шашку, а также пассивно, пока на поле стоят офицеры. Дух падает при потере шашек босса: гвардеец, лейтенант, майор, генерал, лорд-командующий. Потеря императора означает поражение босса."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Фазы"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "У каждой фазы своя расстановка босса, цвет доски.
+1) Стена. Ряд из 8 гвардейцев на краю поля и лейтенант за ним по центру.
+2) Клин. Гвардейцы стоят треугольником без основания, острым углом к вам. За ним — майор: босс начинает ходить дважды.
+3) Ромб. Гвардейцы стоят ромбом, один угол направлен к вам, внутри — генерал. Начинает бить артиллерия.
+4) Двойной эшелон. Впереди гвардейцы полукругом, за ними лорд-командующий, а за лордом — ещё одна линия гвардейцев. Когда у босса останется одна шашка, она становится императором и начинается последняя фаза.
+5) Последний герой. У босса одна шашка — император, на том месте, где закончилась 4-я фаза. Ваши шашки остаются там, где стояли. Если у вас меньше 6 шашек, на поле в случайных местах появляются ещё 2. Первым ходит босс. Если в 4-й фазе вы выбили сразу две последние шашки, император появляется в центре поля, как будто туда ударил снаряд."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator7" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Особенности фигур"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("30_4dcq1")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Гвардеец"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Обычная шашка босса. Если её перевернуть, она становится вашим пленным."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("31_ln73n")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2/HBoxContainer"]
+layout_mode = 2
+text = "Пленный"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Ваша шашка с особой текстурой. Легче переворачивается и бьёт слабее обычной. Перевёрнутый пленный снова становится гвардейцем."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("32_4ayxs")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3/HBoxContainer"]
+layout_mode = 2
+text = "Лейтенант"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Немного тяжелее гвардейца и повышает боевой дух босса каждый ход. Если его перевернуть, он погибает."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("33_jwire")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4/HBoxContainer"]
+layout_mode = 2
+text = "Майор"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Ещё тяжелее, повышает дух сильнее. Босс ходит 2 раза за ход. Если его перевернуть, он погибает."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("34_q3lxf")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5/HBoxContainer"]
+layout_mode = 2
+text = "Генерал"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Не переворачивается. Пока он на поле, по вам бьёт артиллерия."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("35_du0lg")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6/HBoxContainer"]
+layout_mode = 2
+text = "Лорд-командующий"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Не переворачивается. Пока он на поле, шашки босса вообще не переворачиваются, по вам бьёт артиллерия и босс ходит 2 раза за ход."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer7"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 30
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer7/HBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer7/HBoxContainer/Panel"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("36_l8t7c")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer7/HBoxContainer"]
+layout_mode = 2
+text = "Император"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/VBoxContainer7"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Самая тяжёлая шашка. Боевой дух всегда максимальный, шашки босса не переворачиваются, босс ходит 2 раза. Артиллерия бьёт сразу в двух местах, а при столкновениях император создаёт жёлтую ударную волну."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer7" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer7"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Повышение звания"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer7"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Когда у босса остаётся одна шашка, она получает повышение: гвардеец → лейтенант → майор → генерал → лорд-командующий. Звучит сигнал. Повышение происходит один раз за фазу. В последней фазе единственная оставшаяся шашка становится императором."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator6" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer8" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer8"]
+layout_mode = 2
+size_flags_horizontal = 0
+text = "Артиллерия"
+label_settings = ExtResource("5_q3lxf")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Алый батальон/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer8"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Через 4 хода (считаются ходы обеих сторон) на поле появляется вращающаяся метка. Через 2 ваших хода в неё падает снаряд: взрыв отбрасывает все шашки вокруг, тяжёлые слабее. После взрыва отсчёт начинается заново."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("41_ms0i0")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

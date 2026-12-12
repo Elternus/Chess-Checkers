@@ -1,0 +1,534 @@
+[gd_scene load_steps=14 format=3 uid="uid://byeuceswnqae0"]
+
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="1_e7hra"]
+[ext_resource type="Script" uid="uid://b17prp5k7anmk" path="res://scripts/tutorial/return_to_totorial_button_.gd" id="1_ps4un"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="2_ps4un"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="3_hyqxt"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="4_7fxfi"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_vokaq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_s7ev7"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_c6m8q"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_p5qhk"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ps4un"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_hyqxt"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7fxfi"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vokaq"]
+
+[node name="TutirialVariantSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ps4un")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("1_e7hra")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_ps4un")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="None2" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Чапаев"
+label_settings = ExtResource("3_hyqxt")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+tab_alignment = 1
+current_tab = 0
+drag_to_rearrange_enabled = true
+use_hidden_tabs_for_min_size = true
+
+[node name="Правила" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_vertical = 100
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Цель игры"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "Цель Чапаева — выбить все шашки противника за пределы игрового поля, сохранив хотя бы одну свою шашку"
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Начало игры"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> В игре участвуют два игрока: белые и чёрные.
+> Игровое поле состоит из 8×8 клеток.
+> Каждый игрок начинает с 8 шашками.
+> Шашки располагаются двумя рядами друг напротив друга по противоположным краям доски.
+> Первым ходит игрок, выбранный случайным образом или заранее определённый настройками игры."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Ход игры"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit3" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Игроки ходят по очереди.
+> За один ход игрок выбирает одну свою шашку и запускает её в сторону противника.
+> Шашка движется по игровому полю, сталкиваясь с другими шашками.
+> Задача игрока — выбить шашки противника за пределы доски.
+> После завершения хода определяется, кто будет ходить следующим."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Передача хода"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit4" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Если игрок выбил хотя бы одну шашку противника и при этом не потерял ни одной своей, он получает дополнительный ход.
+> Если игрок потерял хотя бы одну свою шашку, ход переходит к противнику.
+> Если игрок не выбил ни одной шашки противника, ход также переходит к противнику."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Окончание игры"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit5" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Побеждает игрок, который выбил все шашки противника и сохранил хотя бы одну свою.
+> Если оба игрока потеряли все свои шашки, объявляется ничья."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="Режимы" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Режимы"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_vertical = 54
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TextEdit7" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ps4un")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hyqxt")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_7fxfi")
+text = "В Чапаеве доступны два режима: классический и соревновательный. Они отличаются продолжительностью игры и расположением шашек после завершения партии."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 30
+text = "Классический режим"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit3" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ps4un")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hyqxt")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_7fxfi")
+text = "> Игра состоит из одной партии.
+> В начале шашки располагаются по противоположным краям доски: по 8 шашек у каждого игрока.
+> Побеждает игрок, который выбил все шашки противника, сохранив хотя бы одну свою.
+> Если оба игрока потеряли все шашки, объявляется ничья"
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 30
+text = "Соревновательный режим"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit8" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ps4un")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hyqxt")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_7fxfi")
+text = "Соревновательный режим состоит из нескольких партий, в которых положение шашек постепенно меняется в зависимости от результатов предыдущей партии"
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="Label8" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "После победы"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit4" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ps4un")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hyqxt")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_7fxfi")
+text = "> Шашки победителя перемещаются на одну клетку ближе к противнику.
+> Шашки проигравшего перемещаются на одну клетку дальше от противника.
+> Если шашки проигравшего уже находятся на крайней линии, они остаются на месте."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "После ничьей"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit5" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ps4un")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hyqxt")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_7fxfi")
+text = "> Шашки обоих игроков перемещаются на одну клетку в сторону своих первоначальных позиций.
+> Если шашки уже находятся на своих начальных позициях, они остаются на месте."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="Label6" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Окончание соревнования"
+label_settings = ExtResource("4_7fxfi")
+
+[node name="TextEdit6" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Режимы/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_ps4un")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_hyqxt")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_7fxfi")
+text = "Игра продолжается до тех пор, пока один из игроков не достигнет предпоследней линии доски и не одержит ещё одну победу."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="Управление" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_vertical = 100
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Запуск шашки"
+label_settings = ExtResource("4_7fxfi")
+autowrap_mode = 3
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Нажмите на свою шашку и отведите палец или курсор в противоположную сторону от желаемого направления движения.
+> Между шашкой и указателем появится линия, показывающая направление и силу удара.
+> Чем дальше вы отводите палец, тем сильнее будет запуск.
+> Отпустите палец, чтобы запустить шашку."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_vokaq")
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Столкновения"
+label_settings = ExtResource("4_7fxfi")
+autowrap_mode = 3
+
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Шашки обладают инерцией и физикой столкновений.
+> При столкновении шашки отталкиваются друг от друга.
+> Сила и направление столкновения зависят от скорости и угла удара.
+> Одна шашка может столкнуть несколько других шашек."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Слабый удар"
+label_settings = ExtResource("4_7fxfi")
+autowrap_mode = 3
+
+[node name="TextEdit3" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Если просто нажать на шашку или отвести палец на минимальное расстояние, вместо запуска произойдёт слабый удар.
+> Вокруг выбранной шашки создаётся небольшая ударная волна.
+> Шашки поблизости отталкиваются от неё.
+> Чем ближе находится другая шашка, тем сильнее на неё воздействует ударная волна."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Вылет за пределы поля"
+label_settings = ExtResource("4_7fxfi")
+autowrap_mode = 3
+
+[node name="TextEdit4" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Шашка считается выбывшей, если более половины её хитбокса находится за пределами игрового поля.
+> Если за пределы поля вышла меньшая часть хитбокса, шашка остаётся в игре."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Переворот шашки"
+label_settings = ExtResource("4_7fxfi")
+autowrap_mode = 3
+
+[node name="TextEdit5" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "> Если шашка переворачивается и остаётся на игровом поле, она меняет цвет и переходит под управление противника.
+> Предыдущий владелец шашки теряет её.
+> Переворот может произойти при сильном столкновении с другой шашкой."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Panel" type="PanelContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/Panel"]
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/Panel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Подсказка"
+label_settings = ExtResource("4_7fxfi")
+horizontal_alignment = 2
+autowrap_mode = 3
+
+[node name="TextEdit5" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Управление/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_s7ev7")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_c6m8q")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_p5qhk")
+text = "Старайтесь не просто сильно запускать шашки, а выбирать направление и силу удара. Иногда слабый удар оказывается эффективнее сильного, особенно если необходимо столкнуть несколько шашек противника одновременно."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("5_vokaq")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

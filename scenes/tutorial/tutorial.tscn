@@ -1,7 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://bxva1ohxbxcm5"]
+[gd_scene load_steps=6 format=3 uid="uid://bxva1ohxbxcm5"]
 
 [ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="1_bmltb"]
+[ext_resource type="Script" uid="uid://bhkes667flmay" path="res://scripts/tutorial/tutorial.gd" id="1_r23bs"]
 [ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="2_g40di"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="3_g40di"]
 [ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="3_r23bs"]
 
 [node name="Tutorial" type="Control"]
@@ -11,6 +13,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_r23bs")
 
 [node name="BackGround" type="ColorRect" parent="."]
 material = ExtResource("1_bmltb")
@@ -25,6 +28,82 @@ pixel_size = 5.0
 bg_color_index = 6
 fg_color_index = 8
 
-[node name="Node" type="Node" parent="."]
+[node name="MarginContainer2" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="None4" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="None2" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+text = "Обучение"
+label_settings = ExtResource("3_g40di")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="None5" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="None3" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 25
+
+[node name="ChessTutorial" type="Button" parent="MarginContainer2/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Шахматы"
+
+[node name="CheckersTutorial" type="Button" parent="MarginContainer2/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Шашки
+"
+
+[node name="ChapaevTutorial" type="Button" parent="MarginContainer2/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Чапаев"
+
+[node name="BossTutorial" type="Button" parent="MarginContainer2/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Боссы"
+
+[node name="ReturnButton" type="Button" parent="MarginContainer2/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Назад"
+
+[node name="None" type="Control" parent="MarginContainer2/VBoxContainer"]
+layout_mode = 2
 
 [node name="Panel-VHS" parent="." instance=ExtResource("3_r23bs")]
+
+[connection signal="pressed" from="MarginContainer2/VBoxContainer/VBoxContainer/ChessTutorial" to="." method="_on_chess_tutorial_pressed"]
+[connection signal="pressed" from="MarginContainer2/VBoxContainer/VBoxContainer/CheckersTutorial" to="." method="_on_checkers_tutorial_pressed"]
+[connection signal="pressed" from="MarginContainer2/VBoxContainer/VBoxContainer/ChapaevTutorial" to="." method="_on_chapaev_tutorial_pressed"]
+[connection signal="pressed" from="MarginContainer2/VBoxContainer/VBoxContainer/BossTutorial" to="." method="_on_boss_tutorial_pressed"]
+[connection signal="pressed" from="MarginContainer2/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

@@ -105,6 +105,7 @@ popup/item_0/text = "Русский"
 popup/item_0/id = 0
 popup/item_1/text = "English"
 popup/item_1/id = 1
+popup/item_1/disabled = true
 
 [node name="None2" type="Control" parent="MC/VBC/ScrollContainer/VBoxContainer/HBC-language"]
 layout_mode = 2

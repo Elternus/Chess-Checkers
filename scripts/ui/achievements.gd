@@ -23,6 +23,10 @@ func _build_achievement_list() -> void:
 	var total := GameData.ACHIEVEMENTS.size()
 	var unlocked := GameData.get_unlocked_achievements_count()
 	progress_label.text = "Получено: %d / %d" % [unlocked, total]
+	
+	if unlocked == total - 1:
+		var achievement_id = "complete_all_achievements"
+		GameData.unlock_achievement(achievement_id)
 
 	for achievement_id in GameData.ACHIEVEMENTS:
 		var data: Dictionary = GameData.ACHIEVEMENTS[achievement_id]

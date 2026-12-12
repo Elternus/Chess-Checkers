@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://bdg07rdw00rnd"
+path="res://.godot/imported/Checkers_System_Frame 3.ase_layer_tex-9168c2906ebc47b60c0befa7ebe7ea0a.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/Checkers_System_Frame 3.ase_layer_tex"
+dest_files=["res://.godot/imported/Checkers_System_Frame 3.ase_layer_tex-9168c2906ebc47b60c0befa7ebe7ea0a.res"]
+
+[params]
+

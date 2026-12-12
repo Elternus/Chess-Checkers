@@ -1272,6 +1272,10 @@ layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 5
 
+[node name="None4" type="Control" parent="MarginContainer/VBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(0, 15)
+layout_mode = 2
+
 [node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer2"]
 layout_mode = 2
 

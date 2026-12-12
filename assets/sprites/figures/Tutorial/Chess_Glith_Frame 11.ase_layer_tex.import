@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://cq8055qbspqpn"
+path="res://.godot/imported/Chess_Glith_Frame 11.ase_layer_tex-9dae693754e6c967fc2138d83bde3d22.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 11.ase_layer_tex"
+dest_files=["res://.godot/imported/Chess_Glith_Frame 11.ase_layer_tex-9dae693754e6c967fc2138d83bde3d22.res"]
+
+[params]
+

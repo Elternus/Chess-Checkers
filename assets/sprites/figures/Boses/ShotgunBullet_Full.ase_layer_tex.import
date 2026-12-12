@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://dfoqj87trefbd"
+path="res://.godot/imported/ShotgunBullet_Full.ase_layer_tex-c53a6bdfeb1b99774a551e1ed66a14dc.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Boses/ShotgunBullet_Full.ase_layer_tex"
+dest_files=["res://.godot/imported/ShotgunBullet_Full.ase_layer_tex-c53a6bdfeb1b99774a551e1ed66a14dc.res"]
+
+[params]
+

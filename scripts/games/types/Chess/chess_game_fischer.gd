@@ -81,9 +81,13 @@ var black_time_seconds: float = 0.0
 var clock_increment: float = 0.0
 var clock_enabled: bool = false
 var game_finished: bool = false
+var last_clock_tick_second: int = -1
+var white_clock_warning_played: bool = false
+var black_clock_warning_played: bool = false
 var board_notation: BoardNotation = null
 
 var position_history: Dictionary = {}
+var rook_checkmate_achievement_checked: bool = false
 
 @export var board: GridContainer
 @export var status_label: Label
@@ -96,6 +100,7 @@ func _ready() -> void:
 		initial_back_rank = generate_chess960_back_rank()
 	else:
 		initial_back_rank = ["Башня", "Конь", "Слон", "Ферзь", "Король", "Слон", "Конь", "Башня"]
+	AudioManager.play("game_start")
 	setup_interface()
 	create_board()
 	update_status()
@@ -492,6 +497,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	
 	# Проверяем правила движения фигуры.
 	if not is_en_passant_capture and not is_valid_move(from_cell, to_cell, piece):
+		AudioManager.play("error")
 		return
 
 	var target_piece := get_piece_in_cell(to_cell)
@@ -499,6 +505,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	# Короля нельзя срубить: партия должна завершаться матом.
 	if target_piece != null:
 		if target_piece.animation.begins_with("Король"):
+			AudioManager.play("error")
 			return
 
 	# Временно убираем взятую фигуру.
@@ -661,10 +668,12 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	add_clock_increment()
 
 	# Передаём ход противнику.
+	AudioManager.play("capture" if is_capture else "move")
 	white_turn = not white_turn
 	update_clock_labels()
 	
 	if register_position():
+		AudioManager.play("game_end")
 		status_label.text = "Ничья! Троекратное повторение позиции"
 		set_board_enabled(false)
 		return
@@ -748,6 +757,7 @@ func _column_between(start_column: int, end_column: int, column: int) -> bool:
 
 
 func perform_castling(is_white: bool, kingside: bool) -> void:
+	AudioManager.play("castle")
 	var row := 7 if is_white else 0
 	var king_start := white_king_start_column if is_white else black_king_start_column
 	var rook_start := (white_kingside_rook_column if is_white else black_kingside_rook_column) if kingside else (white_queenside_rook_column if is_white else black_queenside_rook_column)
@@ -794,6 +804,7 @@ func perform_castling(is_white: bool, kingside: bool) -> void:
 	white_turn = not white_turn
 	update_clock_labels()
 	if register_position():
+		AudioManager.play("game_end")
 		status_label.text = "Ничья! Троекратное повторение позиции"
 		set_board_enabled(false)
 		return
@@ -1233,21 +1244,33 @@ func update_game_state() -> void:
 
 	if not can_move:
 		if in_check:
+			AudioManager.play("checkmate")
+			var winner_is_white := not side_to_move
+			if not rook_checkmate_achievement_checked:
+				rook_checkmate_achievement_checked = true
+				# Выдаём достижение после завершения update_game_state().
+				GameData.call_deferred("try_unlock_rook_checkmate", board, winner_is_white)
 			status_label.text = "Мат! Победили " + (
 				"чёрные" if side_to_move else "белые"
 			)
 		else:
+			AudioManager.play("stalemate")
 			status_label.text = "Пат! Ничья"
 
 		set_board_enabled(false)
 		return
 
+	if in_check:
+		AudioManager.play("check")
+
 	if is_insufficient_material():
+		AudioManager.play("game_end")
 		status_label.text = "Ничья! Недостаточно фигур для мата"
 		set_board_enabled(false)
 		return
 	
 	if halfmove_clock >= 100:
+		AudioManager.play("game_end")
 		status_label.text = "Ничья! Правило 50 ходов"
 		set_board_enabled(false)
 		return
@@ -1357,6 +1380,7 @@ func setup_promotion_dialog() -> void:
 func _on_promotion_choice(piece_name: String) -> void:
 	if promotion_pending_piece == null:
 		return
+	AudioManager.play("promotion")
 
 	var animation_name := piece_name
 
@@ -1381,6 +1405,7 @@ func _on_promotion_choice(piece_name: String) -> void:
 	update_clock_labels()
 	
 	if register_position():
+		AudioManager.play("game_end")
 		status_label.text = "Ничья! Троекратное повторение позиции"
 		set_board_enabled(false)
 		print("Ничья: троекратное повторение позиции.")
@@ -1615,6 +1640,9 @@ func register_position() -> bool:
 func setup_chess_clock() -> void:
 	clock_enabled = true
 	clock_increment = 0.0
+	last_clock_tick_second = -1
+	white_clock_warning_played = false
+	black_clock_warning_played = false
 	game_finished = false
 
 	match GameSession.selected_time:
@@ -1720,6 +1748,7 @@ func _process(delta: float) -> void:
 	else:
 		black_time_seconds = maxf(0.0, black_time_seconds - delta)
 
+	_update_clock_audio()
 	update_clock_labels()
 
 	if white_time_seconds <= 0.0:
@@ -1737,10 +1766,30 @@ func _process(delta: float) -> void:
 		return
 
 
+func _update_clock_audio() -> void:
+	var active_time: float = white_time_seconds if white_turn else black_time_seconds
+	if white_turn and active_time <= 20.0 and not white_clock_warning_played:
+		AudioManager.play("clock_warning")
+		white_clock_warning_played = true
+	elif not white_turn and active_time <= 20.0 and not black_clock_warning_played:
+		AudioManager.play("clock_warning")
+		black_clock_warning_played = true
+
+	var current_second: int = int(ceil(active_time))
+	if current_second <= 10 and current_second != last_clock_tick_second:
+		AudioManager.play("clock_tick")
+	last_clock_tick_second = current_second
+
+
 func add_clock_increment() -> void:
 	if not clock_enabled:
 		return
 	# white_turn ещё указывает на игрока, который только что сделал ход.
+	if white_turn:
+		white_clock_warning_played = false
+	else:
+		black_clock_warning_played = false
+	last_clock_tick_second = -1
 	if white_turn:
 		white_time_seconds += clock_increment
 	else:

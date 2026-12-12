@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://d1xh5qyymxjcs"
+path="res://.godot/imported/Chess_System_Frame 5.ase_layer_tex-a712801f7e12c6a60e7d1adfd13830ad.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/Chess_System_Frame 5.ase_layer_tex"
+dest_files=["res://.godot/imported/Chess_System_Frame 5.ase_layer_tex-a712801f7e12c6a60e7d1adfd13830ad.res"]
+
+[params]
+

@@ -1,5 +1,10 @@
 extends Control
 
+@export var boss_button: Button
+
+func _ready() -> void:
+	BossFights.setup_button(boss_button, "chapaev")
+
 func _on_classic_button_pressed() -> void:
 	GameSession.selected_variant = "classic"
 	get_tree().change_scene_to_file("res://scenes/opponent_selection/opponent_selection.tscn")

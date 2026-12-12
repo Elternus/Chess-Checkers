@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://djcx88dd5k2r0"
+path="res://.godot/imported/BossAvatar_Checkers.ase_layer_tex-0f0bc9d9cedc7ea6cfa0e2db4259df71.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/BossAvatar_Checkers.ase_layer_tex"
+dest_files=["res://.godot/imported/BossAvatar_Checkers.ase_layer_tex-0f0bc9d9cedc7ea6cfa0e2db4259df71.res"]
+
+[params]
+

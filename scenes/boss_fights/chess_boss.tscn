@@ -1,0 +1,242 @@
+[gd_scene load_steps=19 format=3 uid="uid://dhe77vrjf5ggv"]
+
+[ext_resource type="Script" uid="uid://rur4j7xfph0n" path="res://scripts/boss/chess/chess_boss.gd" id="1_slgkk"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="1_svkje"]
+[ext_resource type="Texture2D" uid="uid://b52cg10j0dp5y" path="res://assets/sprites/ui/all/profile/BossAvatar_Chess.ase_layer_tex" id="2_71gjn"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="2_rrhrp"]
+[ext_resource type="Texture2D" uid="uid://dfoqj87trefbd" path="res://assets/sprites/figures/Boses/ShotgunBullet_Full.ase_layer_tex" id="3_123n8"]
+[ext_resource type="Texture2D" uid="uid://qsg8mlvx4ebq" path="res://assets/sprites/ui/all/profile/Bot_Dark_Down.ase_layer_tex" id="3_fmvsg"]
+[ext_resource type="Script" uid="uid://cjv2yl47s303d" path="res://scripts/settings/themed_texture_rect.gd" id="4_f6gcn"]
+[ext_resource type="Texture2D" uid="uid://cfgpmu8y8bh0m" path="res://assets/sprites/figures/Boses/ShotgunBullet_Empty.ase_layer_tex" id="4_gcni3"]
+[ext_resource type="Texture2D" uid="uid://dda4my1osm3hk" path="res://assets/sprites/ui/all/profile/Bot_Light_Down.ase_layer_tex" id="5_382r4"]
+[ext_resource type="PackedScene" uid="uid://dnmuaj3mbj0e2" path="res://resources/prefabs/figures/boss_chess.res" id="5_g0q2s"]
+[ext_resource type="AudioStream" uid="uid://b42m8ksbv2skf" path="res://assets/audio/music/Cataclysm.mp3" id="6_123n8"]
+[ext_resource type="Texture2D" uid="uid://dsa54wmd0irp6" path="res://assets/sprites/ui/all/profile/Bot_BW_Down.ase_layer_tex" id="6_673d4"]
+[ext_resource type="AudioStream" uid="uid://nq3clrs04nyi" path="res://assets/audio/music/HAVE MERCY.mp3" id="7_123n8"]
+[ext_resource type="LabelSettings" uid="uid://7knl4v8phnt4" path="res://assets/fonts/label_massage.tres" id="7_slgkk"]
+[ext_resource type="LabelSettings" uid="uid://dmp3suryoj078" path="res://assets/fonts/label_settings2.tres" id="8_71gjn"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="9_123n8"]
+[ext_resource type="Script" uid="uid://ckfrnygc7t5sw" path="res://scripts/profile/help.gd" id="9_rrhrp"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gcni3"]
+
+[node name="ChessBoss" type="Control" node_paths=PackedStringArray("board", "status_label", "return_button", "restart_button", "opponent_rect", "opponent_label", "last_lost_sprite", "ammo_container")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_slgkk")
+board = NodePath("MarginContainer/VBoxContainer/VBoxContainer/Board")
+status_label = NodePath("MarginContainer/VBoxContainer/Panel/StatusLabel")
+return_button = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/Panel/Button/PopupPanel/VBoxContainer/ReturnButton")
+restart_button = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/Panel/Button/PopupPanel/VBoxContainer/RestartButton")
+opponent_rect = NodePath("MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect/TextureRect")
+opponent_label = NodePath("MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect/TextEdit")
+opponent_avatar = ExtResource("2_71gjn")
+last_lost_sprite = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/PanelContainer2/LastLostSprite")
+ammo_container = NodePath("MarginContainer/VBoxContainer/HBoxContainer2/PanelContainer3/HBoxContainer")
+ammo_full_texture = ExtResource("3_123n8")
+ammo_empty_texture = ExtResource("4_gcni3")
+order_pieces_scene = ExtResource("5_g0q2s")
+music_before_fog = ExtResource("6_123n8")
+music_after_fog = ExtResource("7_123n8")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("1_svkje")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_rrhrp")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBC-inf" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="None3" type="Control" parent="MarginContainer/VBoxContainer/HBC-inf"]
+layout_mode = 2
+
+[node name="ThemedTextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/HBC-inf"]
+layout_mode = 2
+texture = ExtResource("3_fmvsg")
+script = ExtResource("4_f6gcn")
+light_texture = ExtResource("5_382r4")
+dark_texture = ExtResource("3_fmvsg")
+bw_texture = ExtResource("6_673d4")
+metadata/_custom_type_script = "uid://cjv2yl47s303d"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 1
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 110.0
+offset_bottom = 110.0
+
+[node name="TextEdit" type="Label" parent="MarginContainer/VBoxContainer/HBC-inf/ThemedTextureRect"]
+layout_mode = 2
+anchor_left = 0.273
+anchor_top = 0.286
+anchor_right = 0.874
+anchor_bottom = 0.719
+offset_left = -1.948
+offset_top = 12.68
+offset_right = -1.02402
+offset_bottom = 10.452
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("StyleBoxEmpty_gcni3")
+text = "Теневой орден"
+label_settings = ExtResource("7_slgkk")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_type_variation = &"BW"
+
+[node name="StatusLabel" type="Label" parent="MarginContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -250.0
+offset_top = -30.0
+offset_right = 250.0
+offset_bottom = 30.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Статус
+Статус с2"
+label_settings = ExtResource("8_71gjn")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Board" type="GridContainer" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(480, 480)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+columns = 8
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="None4" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="PanelContainer3" type="PanelContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/PanelContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="None4" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="PanelContainer2" type="PanelContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="LastLostSprite" type="AnimatedSprite2D" parent="MarginContainer/VBoxContainer/HBoxContainer2/PanelContainer2"]
+z_index = 50
+position = Vector2(50, 50)
+scale = Vector2(2.2, 2.2)
+
+[node name="None5" type="Control" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2/Panel" node_paths=PackedStringArray("button", "info_popup")]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -35.0
+offset_top = -55.0
+offset_right = 44.0
+offset_bottom = 56.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 60
+text = "#"
+flat = true
+script = ExtResource("9_rrhrp")
+button = NodePath(".")
+info_popup = NodePath("PopupPanel")
+
+[node name="PopupPanel" type="PopupPanel" parent="MarginContainer/VBoxContainer/HBoxContainer2/Panel/Button"]
+auto_translate_mode = 1
+position = Vector2i(10, 810)
+size = Vector2i(522, 124)
+visible = true
+always_on_top = true
+
+[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer2/Panel/Button/PopupPanel"]
+offset_left = 12.0
+offset_top = 12.0
+offset_right = 510.0
+offset_bottom = 112.0
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2/Panel/Button/PopupPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "Назад"
+
+[node name="RestartButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer2/Panel/Button/PopupPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "Рестарт"
+
+[node name="None3" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Panel-VHS" parent="." instance=ExtResource("9_123n8")]

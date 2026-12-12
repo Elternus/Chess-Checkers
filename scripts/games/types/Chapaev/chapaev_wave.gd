@@ -4,6 +4,8 @@ extends Node2D
 
 var radius: float = 0.0
 var alpha: float = 0.8
+## Цвет волны (у императора и артиллерии свой).
+var color: Color = Color.WHITE
 
 
 ## Вызывать ПОСЛЕ add_child().
@@ -22,4 +24,4 @@ func _process(_delta: float) -> void:
 
 
 func _draw() -> void:
-	draw_arc(Vector2.ZERO, radius, 0.0, TAU, 48, Color(1, 1, 1, alpha), 3.0, true)
+	draw_arc(Vector2.ZERO, radius, 0.0, TAU, 48, Color(color.r, color.g, color.b, alpha), 3.0, true)

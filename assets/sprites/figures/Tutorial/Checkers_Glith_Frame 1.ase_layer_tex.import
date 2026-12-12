@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://byybvbcn0xkdy"
+path="res://.godot/imported/Checkers_Glith_Frame 1.ase_layer_tex-f63b0ee0c6b59c4daf9ba7b99e16c62b.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/Checkers_Glith_Frame 1.ase_layer_tex"
+dest_files=["res://.godot/imported/Checkers_Glith_Frame 1.ase_layer_tex-f63b0ee0c6b59c4daf9ba7b99e16c62b.res"]
+
+[params]
+

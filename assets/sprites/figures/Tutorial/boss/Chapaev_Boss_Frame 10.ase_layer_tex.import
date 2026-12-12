@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://bj2vrjdpcqtxn"
+path="res://.godot/imported/Chapaev_Boss_Frame 10.ase_layer_tex-5efc2821f4c92cf0d563c1b45f96ff72.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/boss/Chapaev_Boss_Frame 10.ase_layer_tex"
+dest_files=["res://.godot/imported/Chapaev_Boss_Frame 10.ase_layer_tex-5efc2821f4c92cf0d563c1b45f96ff72.res"]
+
+[params]
+

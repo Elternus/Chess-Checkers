@@ -1,0 +1,1744 @@
+[gd_scene load_steps=46 format=4 uid="uid://dff4w0gusigof"]
+
+[ext_resource type="Script" uid="uid://b17prp5k7anmk" path="res://scripts/tutorial/return_to_totorial_button_.gd" id="1_ieax8"]
+[ext_resource type="Material" uid="uid://5ck83ocj3arm" path="res://resources/shaders/mat2.tres" id="1_we7by"]
+[ext_resource type="Script" uid="uid://bduko3lu44uda" path="res://resources/shaders/color_rect2.gd" id="2_fv7ka"]
+[ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="3_c3kh4"]
+[ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="3_ieax8"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="4_8bqkb"]
+[ext_resource type="Texture2D" uid="uid://cudocsnhlm08" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 2.ase_layer_tex" id="6_hsxhi"]
+[ext_resource type="Texture2D" uid="uid://blysbrhh123tu" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 2.ase_layer_tex" id="7_03cc8"]
+[ext_resource type="Texture2D" uid="uid://d3hmpj6vsoaim" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 2.ase_layer_tex" id="8_meb2i"]
+[ext_resource type="Texture2D" uid="uid://ck5ep4nmaa65i" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 1.ase_layer_tex" id="9_a5sv2"]
+[ext_resource type="Texture2D" uid="uid://6pf8qbej5c78" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 1.ase_layer_tex" id="10_hdch1"]
+[ext_resource type="Texture2D" uid="uid://c5nd3eefoumam" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 6.ase_layer_tex" id="11_fxxut"]
+[ext_resource type="Texture2D" uid="uid://c87vwnv1ymcwx" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 6.ase_layer_tex" id="12_6v4dq"]
+[ext_resource type="Texture2D" uid="uid://dilj6fbwcowrt" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 6.ase_layer_tex" id="13_xtxlr"]
+[ext_resource type="Texture2D" uid="uid://c36jooqwmaj86" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 5.ase_layer_tex" id="14_jpsqy"]
+[ext_resource type="Texture2D" uid="uid://7x5jjfx2ncos" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 5.ase_layer_tex" id="15_7b1jv"]
+[ext_resource type="Texture2D" uid="uid://drvng075cqonv" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 5.ase_layer_tex" id="16_5muwe"]
+[ext_resource type="Texture2D" uid="uid://qtsqw4gpm5ds" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 4.ase_layer_tex" id="17_47x6m"]
+[ext_resource type="Texture2D" uid="uid://bvhe42oucx2i5" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 4.ase_layer_tex" id="18_y1b6x"]
+[ext_resource type="Texture2D" uid="uid://dhluykovbsa4o" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 4.ase_layer_tex" id="19_6fyyx"]
+[ext_resource type="Texture2D" uid="uid://oaih0tj16ab6" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 3.ase_layer_tex" id="20_b0ieh"]
+[ext_resource type="Texture2D" uid="uid://dgku40rto50ud" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 3.ase_layer_tex" id="21_h1iog"]
+[ext_resource type="Texture2D" uid="uid://daoso7k03colx" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 3.ase_layer_tex" id="22_ircfq"]
+[ext_resource type="Texture2D" uid="uid://biq8ee0hwh03" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 8.ase_layer_tex" id="23_ack2g"]
+[ext_resource type="Texture2D" uid="uid://gy5tw00bshmd" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 8.ase_layer_tex" id="24_x3rb5"]
+[ext_resource type="Texture2D" uid="uid://ccn8qps8vlyod" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 8.ase_layer_tex" id="25_056xt"]
+[ext_resource type="Texture2D" uid="uid://bb8abv8qmyq70" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 7.ase_layer_tex" id="26_rndnb"]
+[ext_resource type="Texture2D" uid="uid://dmdpkierytm5y" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 7.ase_layer_tex" id="27_1ytd8"]
+[ext_resource type="Texture2D" uid="uid://7ufj8u26psvg" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 7.ase_layer_tex" id="28_7tqwu"]
+[ext_resource type="Texture2D" uid="uid://ur875v8k05gd" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 10.ase_layer_tex" id="29_eg50a"]
+[ext_resource type="Texture2D" uid="uid://c2m00oum6pmxk" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 10.ase_layer_tex" id="30_lth8a"]
+[ext_resource type="Texture2D" uid="uid://bmij3i3t045fb" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 10.ase_layer_tex" id="31_usdrc"]
+[ext_resource type="Texture2D" uid="uid://cqnwr3mufwid4" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 9.ase_layer_tex" id="32_5s7mp"]
+[ext_resource type="Texture2D" uid="uid://dtemls630vahv" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 9.ase_layer_tex" id="33_hpx0t"]
+[ext_resource type="Texture2D" uid="uid://en5fypkqtn5g" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 9.ase_layer_tex" id="34_ev6wm"]
+[ext_resource type="Texture2D" uid="uid://byu3wp3fu8liw" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 12.ase_layer_tex" id="35_wx0kw"]
+[ext_resource type="Texture2D" uid="uid://0hatnrp2gimg" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 12.ase_layer_tex" id="36_xbwjn"]
+[ext_resource type="Texture2D" uid="uid://bisig5hkkcktj" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 12.ase_layer_tex" id="37_51261"]
+[ext_resource type="Texture2D" uid="uid://dnfyy701h071h" path="res://assets/sprites/figures/Tutorial/Chess_System_Frame 11.ase_layer_tex" id="38_wqs47"]
+[ext_resource type="Texture2D" uid="uid://brftf4yjm2icc" path="res://assets/sprites/figures/Tutorial/Chess_Cream_Frame 11.ase_layer_tex" id="39_8jt7m"]
+[ext_resource type="Texture2D" uid="uid://cm6s1k5ipyugg" path="res://assets/sprites/figures/Tutorial/Chess_Glith_Frame 11.ase_layer_tex" id="40_hqdis"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pf640"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_gu82v"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_plaea"]
+
+[sub_resource type="PortableCompressedTexture2D" id="PortableCompressedTexture2D_8bqkb"]
+_data = PackedByteArray("AAADAAUAAAABAAAAQAAAAEAAAACqAAAAUklGRqIAAABXRUJQVlA4TJUAAAAvP8APEC9AmG00f6UR7XWHQyBps/7JFmavcIi0bSZ/Ygd/Pv8BAKp61nwHSI0kSZKSglNICkEhKQR/MHXMETOz+4zo/wTU/zJrEpYkcvDMdIsUPDPd3eKbTfeEzeQU3ohKKbxSOcVaQViSyMGzihQ8e/GjFd6I+l77IDCGGGztiZl90DkEwBgMJGBdEzG3IfcJxX29EQA=")
+size_override = Vector2(64, 64)
+
+[node name="TutirialVariantSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ieax8")
+
+[node name="BackGround" type="ColorRect" parent="."]
+material = ExtResource("1_we7by")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_fv7ka")
+pixel_size = 5.0
+bg_color_index = 6
+fg_color_index = 8
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="None2" type="Control" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Шахматы"
+label_settings = ExtResource("3_ieax8")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+tab_alignment = 1
+current_tab = 0
+drag_to_rearrange_enabled = true
+
+[node name="Правила" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_vertical = 100
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Цель игры"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Цель шахмат — поставить королю противника мат. 
+Мат — это положение, при котором король находится под ударом и у него нет возможности избежать взятия."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Начало игры"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> В шахматы играют два игрока: белые и чёрные.
+> Игровое поле состоит из 64 клеток: 8 по горизонтали и 8 по вертикали.
+> Каждый игрок начинает партию с 16 фигурами.
+> Первым ходят белые, после чего игроки ходят по очереди.
+> За один ход можно переместить только одну фигуру (кроме рокировки)."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Основные правила	"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="TextEdit3" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "1. Каждая фигура ходит по своим правилам, которые описаны во вкладке «Фигуры».
+2. Нельзя перемещать фигуру на клетку, занятую своей фигурой.
+3. Если фигура перемещается на клетку с фигурой противника, она забирает её.
+4. Нельзя совершать ход, после которого собственный король окажется под ударом.
+5. Если королю угрожает взятие, объявляется шах. Игрок обязан защитить короля.
+6. Если королю объявлен шах и его невозможно избежать, объявляется мат, и партия заканчивается."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Особые правила"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="TextEdit4" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Рокировка — особый ход короля и ладьи, позволяющий переместить обе фигуры за один ход, при том условии что ни одна из них до этого ни сделала ни одного хода.
+> Взятие на проходе — особое взятие пешкой пешки противника, стоящей вплотную сбоку, которая только что переместилась на две клетки вперёд.
+> Превращение пешки — когда пешка достигает последней горизонтали, она на выбор превращается в ферзя, ладью, слона или коня."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Ничья"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="TextEdit5" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Правила/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Партия может закончиться вничью в следующих случаях:
+1) Пат — у игрока нет допустимых ходов, но его король не находится под шахом.
+2) Игроки договорились о ничьей.
+> Одна и та же позиция повторилась три раза.
+3) В течение 50 ходов каждого игрока не было взятий и ходов пешками.
+4) На доске осталось недостаточно фигур для постановки мата."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="Фигуры" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Пешка"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -32.0
+offset_right = 192.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("6_hsxhi")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("7_03cc8")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("8_meb2i")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("9_a5sv2")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = SubResource("PortableCompressedTexture2D_8bqkb")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect6" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("10_hdch1")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Перемещается на одну клетку вперёд.
+> С начальной позиции может переместиться на две клетки вперёд.
+> Бьёт фигуры противника по диагонали на одну клетку вперёд.
+> Не может ходить назад."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Ладья"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -32.0
+offset_right = 192.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("11_fxxut")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("12_6v4dq")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("13_xtxlr")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("14_jpsqy")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("15_7b1jv")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect6" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("16_5muwe")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer2"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Перемещается на любое количество клеток по горизонтали или вертикали.
+> Не может перепрыгивать через другие фигуры.
+> Может брать фигуры противника, находящиеся на её пути."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Конь"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -32.0
+offset_right = 192.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("17_47x6m")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("18_y1b6x")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("19_6fyyx")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("20_b0ieh")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("21_h1iog")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect6" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("22_ircfq")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer3"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Перемещается буквой «Г»: две клетки в одном направлении и одна перпендикулярно.
+> Может перепрыгивать через любые фигуры.
+> Бьёт фигуру противника, если она находится на конечной клетке его хода."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer4" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Слон"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -32.0
+offset_right = 192.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("23_ack2g")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("24_x3rb5")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("25_056xt")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("26_rndnb")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("27_1ytd8")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect6" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("28_7tqwu")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer4"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Перемещается на любое количество клеток по диагонали.
+> Не может перепрыгивать через другие фигуры.
+> Всю партию остаётся на клетках одного цвета."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer5" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Ферзь"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -32.0
+offset_right = 192.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("29_eg50a")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("30_lth8a")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("31_usdrc")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("32_5s7mp")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("33_hpx0t")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect6" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("34_ev6wm")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer5"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Перемещается на любое количество клеток по горизонтали, вертикали или диагонали.
+> Не может перепрыгивать через другие фигуры.
+> Сочетает возможности ладьи и слона."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator5" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer6" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Король"
+label_settings = ExtResource("4_8bqkb")
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -192.0
+offset_top = -32.0
+offset_right = 192.0
+offset_bottom = 32.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+theme_override_constants/separation = 0
+
+[node name="TextureRect3" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("35_wx0kw")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("36_xbwjn")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect2" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("37_51261")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextureRect4" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("38_wqs47")
+metadata/_aseprite_wizard_interface_config_ = {
+"layer_section": true,
+"output_section": true,
+"pending_changes": {},
+"slice_section": true
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/System/Chess_System.ase",
+"source_uid": 1561787529710214451
+}
+metadata/_aseprite_wizard_source_file_hash_ = "d42da266e1caedf37defcb65141764a6"
+
+[node name="TextureRect5" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("39_8jt7m")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Cream/Chess_Cream.ase",
+"source_uid": 7544527655600396387
+}
+metadata/_aseprite_wizard_source_file_hash_ = "8a48a85e673e3812f9f8e28c6d099a1f"
+
+[node name="TextureRect6" type="TextureRect" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6/Panel/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("40_hqdis")
+metadata/_aseprite_wizard_interface_config_ = {
+"output_section": true,
+"pending_changes": {}
+}
+metadata/_aseprite_wizard_config_ = {
+"convert_fps_field": 60.0,
+"convert_ms_field": 16.0,
+"convert_to_fps": false,
+"embed_tex": true,
+"i_mode": 1,
+"keep_anim_length": false,
+"layers": [],
+"o_ex_p": "",
+"o_folder": "",
+"o_name": "",
+"only_visible": false,
+"player": "",
+"scale": "2.0",
+"slice": "",
+"source": "res://assets/sprites/figures/Glith/Chess_Glith.ase",
+"source_uid": 8030209370434413551
+}
+metadata/_aseprite_wizard_source_file_hash_ = "c641ec83028fcc039f79c9dac040aede"
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/Фигуры/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer/VBoxContainer6"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "> Перемещается на одну клетку в любом направлении.
+> Не может перемещаться на клетку, атакуемую фигурой противника.
+> Может участвовать в особом ходе — рокировке."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="960" type="Control" parent="MarginContainer/VBoxContainer/TabContainer"]
+visible = false
+layout_mode = 2
+metadata/_tab_index = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer/TabContainer/960"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scroll_vertical = 100
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Что такое шахматы 960?"
+label_settings = ExtResource("4_8bqkb")
+autowrap_mode = 3
+
+[node name="TextEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Шахматы Фишера (Chess960) — разновидность классических шахмат, в которой фигуры на первой и восьмой горизонталях располагаются в случайном порядке.
+
+Главная особенность режима — отсутствие привычной начальной расстановки фигур. Благодаря этому игрокам приходится полагаться на собственное мышление, а не на заученные дебюты."
+editable = false
+wrap_mode = 1
+scroll_fit_content_height = true
+use_custom_word_separators = true
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Основные правила"
+label_settings = ExtResource("4_8bqkb")
+autowrap_mode = 3
+
+[node name="TextEdit2" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = " > Правила передвижения фигур полностью совпадают с классическими шахматами.
+> Пешки располагаются на своих обычных начальных позициях.
+> Фигуры на первой и восьмой горизонталях расставляются случайным образом.
+> Расстановка чёрных фигур зеркально повторяет расстановку белых.
+> Существует 960 возможных начальных расстановок."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator3" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label3" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Правила начальной расстановки"
+label_settings = ExtResource("4_8bqkb")
+autowrap_mode = 3
+
+[node name="TextEdit3" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "При создании позиции должны соблюдаться три условия:
+1. Два слона должны находиться на клетках разного цвета.
+2. Король должен располагаться между двумя ладьями.
+3. Остальные фигуры (ферзь и два коня) размещаются на оставшихся клетках."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator2" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label4" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Рокировка в Chess960"
+label_settings = ExtResource("4_8bqkb")
+autowrap_mode = 3
+
+[node name="TextEdit4" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "Рокировка сохраняется, но из-за нестандартного расположения фигур работает немного иначе.
+После рокировки фигуры всегда оказываются на тех же клетках, что и в обычных шахматах:
+> При короткой рокировке король оказывается на клетке G, а ладья — на F.
+> При длинной рокировке король оказывается на клетке C, а ладья — на D.
+При этом сохраняются основные ограничения классической рокировки: король и соответствующая ладья не должны были ранее ходить, между ними не должно быть мешающих фигур, а король не должен проходить через атакованные клетки или находиться под шахом."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="HSeparator4" type="HSeparator" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label5" type="Label" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "Главное отличие от классических шахмат"
+label_settings = ExtResource("4_8bqkb")
+autowrap_mode = 3
+
+[node name="TextEdit5" type="TextEdit" parent="MarginContainer/VBoxContainer/TabContainer/960/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/normal = SubResource("StyleBoxEmpty_pf640")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_gu82v")
+theme_override_styles/read_only = SubResource("StyleBoxEmpty_plaea")
+text = "В обычных шахматах игроки часто используют заранее подготовленные дебюты. В Chess960 каждая партия начинается с новой расстановки, поэтому необходимо самостоятельно искать лучшие ходы уже с первых минут игры."
+wrap_mode = 1
+scroll_fit_content_height = true
+
+[node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 80)
+layout_mode = 2
+text = "Назад"
+
+[node name="Panel-VHS" parent="." instance=ExtResource("3_c3kh4")]
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="CnC"
+config/name="CnC-BossFights"
 config/tags=PackedStringArray("аврора_ос", "шахматы", "шашки")
 run/main_scene="uid://s1yo54m1uxar"
 config/features=PackedStringArray("4.4", "GL Compatibility")
@@ -30,6 +30,7 @@ GameSession="*res://scripts/autoload/game_session.gd"
 PlayerStats="*res://scripts/autoload/player_stats.gd"
 SettingsApplier="*res://scripts/autoload/settings_applier.gd"
 LanNetwork="*res://scripts/autoload/lan_network.gd"
+AudioManager="*res://scripts/autoload/audio_manager.gd"
 
 [display]
 
@@ -51,10 +52,8 @@ enabled=PackedStringArray("res://addons/AsepriteWizard/plugin.cfg")
 folder_colors={
 "res://addons/": "gray",
 "res://addons/AsepriteWizard/": "gray",
-"res://animations/": "red",
 "res://assets/": "teal",
-"res://assets/sprites/": "teal",
-"res://localization/": "purple",
+"res://assets/sprites/animation/": "red",
 "res://resources/": "green",
 "res://scenes/": "orange",
 "res://scripts/": "yellow"

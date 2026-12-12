@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://cvycwk0wtgsdb"
+path="res://.godot/imported/Checkers_Boss_Frame 6.ase_layer_tex-88b45ad97be5f9816b9cc1a2a22fad37.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/boss/Checkers_Boss_Frame 6.ase_layer_tex"
+dest_files=["res://.godot/imported/Checkers_Boss_Frame 6.ase_layer_tex-88b45ad97be5f9816b9cc1a2a22fad37.res"]
+
+[params]
+

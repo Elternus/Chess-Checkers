@@ -111,6 +111,9 @@ var black_time_seconds: float = 0.0
 var clock_increment: float = 0.0
 var clock_enabled: bool = false
 var clock_sync_timer: float = 0.0
+var last_clock_tick_second: int = -1
+var white_clock_warning_played: bool = false
+var black_clock_warning_played: bool = false
 
 
 var position_history: Dictionary = {}
@@ -126,6 +129,7 @@ func _ready() -> void:
 		initial_back_rank = generate_chess960_back_rank()
 	else:
 		initial_back_rank = ["Башня", "Конь", "Слон", "Ферзь", "Король", "Слон", "Конь", "Башня"]
+	AudioManager.play("game_start")
 	setup_interface()
 	create_board()
 	update_status()
@@ -641,6 +645,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	
 	# Проверяем правила движения фигуры.
 	if not is_en_passant_capture and not is_valid_move(from_cell, to_cell, piece):
+		AudioManager.play("error")
 		return
 
 	var target_piece := get_piece_in_cell(to_cell)
@@ -648,6 +653,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	# Короля нельзя срубить: партия должна завершаться матом.
 	if target_piece != null:
 		if target_piece.animation.begins_with("Король"):
+			AudioManager.play("error")
 			return
 
 	# Временно убираем взятую фигуру.
@@ -828,6 +834,7 @@ func move_piece(from_cell: Button, to_cell: Button) -> void:
 	
 	# Передаём ход противнику.
 	add_clock_increment()
+	AudioManager.play("capture" if is_capture else "move")
 	white_turn = not white_turn
 	
 	if register_position():
@@ -961,6 +968,7 @@ func _column_between(start_column: int, end_column: int, column: int) -> bool:
 
 
 func perform_castling(is_white: bool, kingside: bool) -> void:
+	AudioManager.play("castle")
 	var row: int = 7 if is_white else 0
 	var king_start: int = white_king_start_column if is_white else black_king_start_column
 	var rook_start: int = (white_kingside_rook_column if is_white else black_kingside_rook_column) if kingside else (white_queenside_rook_column if is_white else black_queenside_rook_column)
@@ -1470,6 +1478,9 @@ func update_game_state() -> void:
 
 		return
 
+	if in_check:
+		AudioManager.play("check")
+
 	if is_insufficient_material():
 		finish_game("Ничья!\nНедостаточно фигур\nдля мата")
 		return
@@ -1585,6 +1596,7 @@ func _on_promotion_choice(piece_name: String) -> void:
 	print("Pending piece: ", promotion_pending_piece)
 
 	if network_game and not multiplayer.is_server():
+		AudioManager.play("promotion")
 		rpc_id(1, "rpc_submit_promotion", piece_name)
 		promotion_popup.hide()
 		return
@@ -1595,6 +1607,7 @@ func _on_promotion_choice(piece_name: String) -> void:
 func _finish_promotion(piece_name: String) -> void:
 	if promotion_pending_piece == null:
 		return
+	AudioManager.play("promotion")
 
 	var animation_name := piece_name
 
@@ -2148,8 +2161,18 @@ func apply_board_state(state: Dictionary) -> void:
 
 ##   winner — "white", "black" или "draw" (по умолчанию ничья)
 func finish_game(result: String, winner: String = "draw") -> void:
+	if result.begins_with("Мат!"):
+		AudioManager.play("checkmate")
+	elif result.begins_with("Пат!"):
+		AudioManager.play("stalemate")
+	else:
+		AudioManager.play("game_end")
+
 	if game_over:
 		return
+	# Выполняем выдачу достижения после завершения текущего вызова.
+	if result.begins_with("Мат!") and (winner == "white" or winner == "black"):
+		GameData.call_deferred("try_unlock_rook_checkmate", board, winner == "white")
  
 	game_over = true
 	game_result = result
@@ -2541,6 +2564,9 @@ func update_board_orientation() -> void:
 func setup_chess_clock() -> void:
 	clock_enabled = true
 	clock_increment = 0.0
+	last_clock_tick_second = -1
+	white_clock_warning_played = false
+	black_clock_warning_played = false
 
 	match GameSession.selected_time:
 		"no time":
@@ -2674,6 +2700,7 @@ func _process(delta: float) -> void:
 			black_time_seconds - delta
 		)
 
+	_update_clock_audio()
 	update_clock_labels()
 
 	# Проверяем окончание времени.
@@ -2714,12 +2741,32 @@ func rpc_receive_clock(
 	update_clock_labels()
 
 
+func _update_clock_audio() -> void:
+	var active_time: float = white_time_seconds if white_turn else black_time_seconds
+	if white_turn and active_time <= 20.0 and not white_clock_warning_played:
+		AudioManager.play("clock_warning")
+		white_clock_warning_played = true
+	elif not white_turn and active_time <= 20.0 and not black_clock_warning_played:
+		AudioManager.play("clock_warning")
+		black_clock_warning_played = true
+
+	var current_second: int = int(ceil(active_time))
+	if current_second <= 10 and current_second != last_clock_tick_second:
+		AudioManager.play("clock_tick")
+	last_clock_tick_second = current_second
+
+
 func add_clock_increment() -> void:
 	if not clock_enabled:
 		return
 
 	# white_turn здесь ещё обозначает игрока,
 	# который только что сделал ход.
+	if white_turn:
+		white_clock_warning_played = false
+	else:
+		black_clock_warning_played = false
+	last_clock_tick_second = -1
 	if white_turn:
 		white_time_seconds += clock_increment
 	else:

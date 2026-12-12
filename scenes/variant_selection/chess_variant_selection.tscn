@@ -6,7 +6,7 @@
 [ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="3_kfn5f"]
 [ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_xx0od"]
 
-[node name="ChessVariantSelection" type="Control"]
+[node name="ChessVariantSelection" type="Control" node_paths=PackedStringArray("boss_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,6 +14,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_kc0xr")
+boss_button = NodePath("MarginContainer/VBoxContainer/VBoxContainer/BossButton")
 
 [node name="BackGround" type="ColorRect" parent="."]
 material = ExtResource("2_kfn5f")
@@ -79,6 +80,11 @@ text = "Классические"
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 text = "Шахматы-960"
+
+[node name="BossButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Битва с босом"
 
 [node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 100)

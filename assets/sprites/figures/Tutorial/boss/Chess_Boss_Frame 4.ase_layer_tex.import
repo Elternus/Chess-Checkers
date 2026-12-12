@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://ddd0ucbt8t63p"
+path="res://.godot/imported/Chess_Boss_Frame 4.ase_layer_tex-0e78bdc401db956a040044522eece394.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Tutorial/boss/Chess_Boss_Frame 4.ase_layer_tex"
+dest_files=["res://.godot/imported/Chess_Boss_Frame 4.ase_layer_tex-0e78bdc401db956a040044522eece394.res"]
+
+[params]
+

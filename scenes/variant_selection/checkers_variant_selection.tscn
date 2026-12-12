@@ -6,7 +6,7 @@
 [ext_resource type="LabelSettings" uid="uid://d04xg5f2ow0fd" path="res://assets/fonts/label_title.tres" id="3_kfn5f"]
 [ext_resource type="PackedScene" uid="uid://dfna2snmtuaxu" path="res://resources/prefabs/panel_vhs.tscn" id="5_xx0od"]
 
-[node name="CheckersVariantSelection" type="Control"]
+[node name="CheckersVariantSelection" type="Control" node_paths=PackedStringArray("boss_button")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -14,6 +14,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_2hcgb")
+boss_button = NodePath("MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2/BossButton")
 
 [node name="BackGround" type="ColorRect" parent="."]
 material = ExtResource("2_kfn5f")
@@ -65,32 +66,54 @@ label_settings = ExtResource("3_kfn5f")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer/VBoxContainer"]
 layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = 30
 
-[node name="RussianButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_right = 15
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 15
+
+[node name="RussianButton" type="Button" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2"]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 text = "Русские"
 
-[node name="EnglishButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+[node name="EnglishButton" type="Button" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2"]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 text = "Английские"
 
-[node name="RussianButton2" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+[node name="RussianButton2" type="Button" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2"]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 text = "Русские
 (поддавки)"
 
-[node name="EnglishButton2" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer"]
+[node name="EnglishButton2" type="Button" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2"]
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 text = "Английские
 (поддавки)"
+
+[node name="BossButton" type="Button" parent="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+text = "Битва с босом"
 
 [node name="ReturnButton" type="Button" parent="MarginContainer/VBoxContainer"]
 custom_minimum_size = Vector2(0, 100)
@@ -99,8 +122,8 @@ text = "Назад"
 
 [node name="Panel-VHS" parent="." instance=ExtResource("5_xx0od")]
 
-[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/RussianButton" to="." method="_on_russian_button_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/EnglishButton" to="." method="_on_english_button_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/RussianButton2" to="." method="_on_russian_giveaway_button_pressed"]
-[connection signal="pressed" from="MarginContainer/VBoxContainer/VBoxContainer/EnglishButton2" to="." method="_on_english_giveaway_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2/RussianButton" to="." method="_on_russian_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2/EnglishButton" to="." method="_on_english_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2/RussianButton2" to="." method="_on_russian_giveaway_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/ScrollContainer/VBoxContainer/MarginContainer/VBoxContainer2/EnglishButton2" to="." method="_on_english_giveaway_button_pressed"]
 [connection signal="pressed" from="MarginContainer/VBoxContainer/ReturnButton" to="." method="_on_return_button_pressed"]

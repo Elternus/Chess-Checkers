@@ -34,7 +34,7 @@ const ACHIEVEMENTS := {
 	},
 	"chess_classic_hard_win": {
 		"title": "Гроссмейстер",
-		"description": "Победи бота в классических шахматах на высокой сложности.",
+		"description": "Победи бота в классических шахматах на сложном уровне сложности.",
 	},
 	"chess_fischer_easy_win": {
 		"title": "Нестандартный подход",
@@ -46,7 +46,7 @@ const ACHIEVEMENTS := {
 	},
 	"chess_fischer_hard_win": {
 		"title": "Повелитель Фишера",
-		"description": "Победи бота в шахматах Фишера на высокой сложности.",
+		"description": "Победи бота в шахматах Фишера на сложном уровне сложности.",
 	},
 	"checkers_russian_classic_easy_win": {
 		"title": "Первый ход",
@@ -58,7 +58,7 @@ const ACHIEVEMENTS := {
 	},
 	"checkers_russian_classic_hard_win": {
 		"title": "Гроссмейстер шашек",
-		"description": "Победи бота в русских шашках на сложной сложности.",
+		"description": "Победи бота в русских шашках на сложном уровне сложности.",
 	},
 	"checkers_english_classic_easy_win": {
 		"title": "Юный джентельмен",
@@ -70,7 +70,7 @@ const ACHIEVEMENTS := {
 	},
 	"checkers_english_classic_hard_win": {
 		"title": "Шашечный лорд",
-		"description": "Победи бота в английских шашках на сложной сложности.",
+		"description": "Победи бота в английских шашках на сложном уровне сложности.",
 	},
 	"checkers_russian_giveaway_easy_win": {
 		"title": "Исскуство проигрывать",
@@ -82,7 +82,7 @@ const ACHIEVEMENTS := {
 	},
 	"checkers_russian_giveaway_hard_win": {
 		"title": "Король поддавков",
-		"description": "Победи бота в русских шашках (поддавки) на сложной сложности.",
+		"description": "Победи бота в русских шашках (поддавки) на сложном уровне сложности.",
 	},
 	"checkers_english_giveaway_easy_win": {
 		"title": "Добровольная жертва",
@@ -94,8 +94,64 @@ const ACHIEVEMENTS := {
 	},
 	"checkers_english_giveaway_hard_win": {
 		"title": "Великий жертвователь",
-		"description": "Победи бота в английских шашках (поддавки) на сложной сложности.",
+		"description": "Победи бота в английских шашках (поддавки) на сложном уровне сложности.",
 	},
+	"chapaev_classic_easy_win": {
+		"title": "Пальцем в небо!",
+		"description": "Победи бота в Чапаеве на лёгкой сложности.",
+	},
+	"chapaev_classic_normal_win": {
+		"title": "Меткий стрелок",
+		"description": "Победи бота в Чапаеве на средней сложности.",
+	},
+	"chapaev_classic_hard_win": {
+		"title": "Чапаев одобряет",
+		"description": "Победи бота в Чапаеве на сложном уровне сложности.",
+	},
+	"chapaev_competitive_easy_win": {
+		"title": "Не промахнись",
+		"description": "Победи бота в соревновательном Чапаеве на лёгкой сложности.",
+	},
+	"chapaev_competitive_normal_win": {
+		"title": "Скилл или чит?",
+		"description": "Победи бота в соревновательном Чапаеве на средней сложности.",
+	},
+	"chapaev_competitive_hard_win": {
+		"title": "Абсолютный Чемпион",
+		"description": "Победи бота в соревновательном Чапаеве на сложном уровне сложности.",
+	},
+	"chess_rook_checkmate": {
+		"title": "THE ROOK!",
+		"description": "Поставь мат ладьёй в любом варианте шахмат.",
+	},
+	"chapaev_last_flip_win": {
+		"title": "Случайности не случайны",
+		"description": "Победи в Чапаеве, оставшись без шашек, когда последняя шашка противника перевернулась на твою сторону.",
+	},
+	"chapaev_competitive_undefeated": {
+		"title": "Без поражений",
+		"description": "Победи в соревновательном Чапаеве, не проиграв ни одного раунда.",
+	},
+	"chapaev_competitive_hard_undefeated": {
+		"title": "Как?",
+		"description": "Победи бота на сложном уровне сложности в соревновательном Чапаеве, не проиграв ни одного раунда.",
+	},
+	"chess_boss_win": {
+		"title": "Шах и мат, машина",
+		"description": "Победите Теневой Орден.",
+	},
+	"checkers_boss_win": {
+		"title": "Тотальная зачистка",
+		"description": "Победите Железный легион.",
+	},
+	"chapaev_boss_win": {
+		"title": "Идеальный рикошет",
+		"description": "Победите Алый батальон.",
+	},
+	"complete_all_achievements": {
+		"title": "Конец?",
+		"description": "Выполни все достижения."
+	}
 }
 
 # --- Ключи настроек (константы, чтобы не опечататься в строках) ---
@@ -190,7 +246,19 @@ func load_from_disk() -> void:
 	for achievement_id in ACHIEVEMENTS:
 		if cfg.get_value(ACHIEVEMENTS_SECTION, achievement_id, false) == true:
 			achievements[achievement_id] = true
+
+	# Достижение «все достижения» действительно только если выполнены
+	# ВСЕ текущие достижения из каталога. При добавлении нового ID старый
+	# сохранённый флаг автоматически сбрасывается.
+	var had_complete_flag: bool = bool(achievements.get("complete_all_achievements", false))
+	var all_current_unlocked := _are_all_regular_achievements_unlocked()
+	if not all_current_unlocked:
+		achievements.erase("complete_all_achievements")
+	elif not had_complete_flag:
+		achievements["complete_all_achievements"] = true
 	# Сигналы здесь не эмитим: SettingsApplier сам применит всё при старте.
+	if had_complete_flag != achievements.get("complete_all_achievements", false):
+		save_now()
 
 
 func save_now() -> void:
@@ -229,8 +297,126 @@ func unlock_achievement(achievement_id: String) -> bool:
 
 	achievements[achievement_id] = true
 	achievement_unlocked.emit(achievement_id)
+
+	# Проверяем каталог целиком после каждого нового достижения.
+	# Само мета-достижение исключено из списка обязательных.
+	if achievement_id != "complete_all_achievements":
+		_check_complete_all_achievements()
+
 	save_now()
 	return true
+
+
+func _are_all_regular_achievements_unlocked() -> bool:
+	for required_id in ACHIEVEMENTS:
+		if required_id == "complete_all_achievements":
+			continue
+		if not achievements.get(required_id, false):
+			return false
+	return true
+
+
+func _check_complete_all_achievements() -> void:
+	if achievements.get("complete_all_achievements", false):
+		return
+	if _are_all_regular_achievements_unlocked():
+		achievements["complete_all_achievements"] = true
+		achievement_unlocked.emit("complete_all_achievements")
+
+
+
+## Проверяет мат ладьёй и выдаёт общее шахматное достижение.
+func try_unlock_rook_checkmate(board: Node, winner_is_white: bool) -> bool:
+	if board == null or not is_instance_valid(board):
+		return false
+
+	var pieces_by_square: Dictionary = {}
+	var rook_squares: Array[Vector2i] = []
+	var king_square := Vector2i(-1, -1)
+
+	for cell in board.get_children():
+		if not cell is Button:
+			continue
+
+		var parts: PackedStringArray = str(cell.name).split("_")
+		if parts.size() < 3:
+			continue
+		if not parts[1].is_valid_int() or not parts[2].is_valid_int():
+			continue
+
+		var square := Vector2i(int(parts[1]), int(parts[2]))
+
+		var piece: AnimatedSprite2D = null
+		var stored: Variant = cell.get_meta("piece", null)
+
+		if stored is AnimatedSprite2D and is_instance_valid(stored):
+			piece = stored
+		else:
+			for child in cell.get_children():
+				if child is AnimatedSprite2D and is_instance_valid(child):
+					piece = child
+					break
+
+		if piece == null:
+			continue
+
+		var animation_name := str(piece.animation)
+		var is_white := bool(piece.get_meta(
+			"is_white",
+			animation_name.ends_with("_Б")
+		))
+
+		var piece_type := str(piece.get_meta("piece_type", ""))
+		if piece_type.is_empty():
+			piece_type = animation_name.get_slice("_", 0)
+
+		pieces_by_square[square] = {
+			"white": is_white,
+			"type": piece_type
+		}
+
+		if piece_type == "Король" and is_white != winner_is_white:
+			king_square = square
+
+		if piece_type in ["Ладья", "Башня"] and is_white == winner_is_white:
+			rook_squares.append(square)
+
+	if king_square.x < 0:
+		return false
+
+	for rook_square in rook_squares:
+		var same_row := rook_square.x == king_square.x
+		var same_column := rook_square.y == king_square.y
+
+		if not same_row and not same_column:
+			continue
+
+		if rook_square == king_square:
+			continue
+
+		var step := Vector2i(
+			0 if same_column else (1 if king_square.x > rook_square.x else -1),
+			0 if same_row else (1 if king_square.y > rook_square.y else -1)
+		)
+
+		var blocked := false
+
+		# Максимум 7 клеток: бесконечный цикл невозможен.
+		for distance in range(1, 8):
+			var cursor := rook_square + step * distance
+
+			if cursor == king_square:
+				break
+
+			if pieces_by_square.has(cursor):
+				blocked = true
+				break
+
+		if not blocked:
+			return unlock_achievement("chess_rook_checkmate")
+
+	return false
+
 
 
 ## Проверяет, получено ли достижение.

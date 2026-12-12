@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://sc6pqtmjq5c2"
+path="res://.godot/imported/BossAvatar_Chapaev.ase_layer_tex-237d76f2dc460237e50ed2d6e0eb74cd.res"
+
+[deps]
+
+source_file="res://assets/sprites/ui/all/profile/BossAvatar_Chapaev.ase_layer_tex"
+dest_files=["res://.godot/imported/BossAvatar_Chapaev.ase_layer_tex-237d76f2dc460237e50ed2d6e0eb74cd.res"]
+
+[params]
+

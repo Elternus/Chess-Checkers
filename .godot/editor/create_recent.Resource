@@ -1,3 +1,4 @@
+LabelSettings
 ThemedLabelSettings
 Translation
 ShaderMaterial

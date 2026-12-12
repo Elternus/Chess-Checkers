@@ -17,5 +17,5 @@ layer/only_visible_layers=false
 sheet/sheet_type="packed"
 sheet/sheet_columns=12
 sheet/frame_padding=0
-sheet/scale=1
+sheet/scale=3
 animation/round_fps=true

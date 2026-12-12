@@ -1,0 +1,14 @@
+[remap]
+
+importer="aseprite_wizard.plugin.static-texture-split-layer"
+type="PortableCompressedTexture2D"
+uid="uid://c34rpek8n5ymd"
+path="res://.godot/imported/FightIcons_1.ase_layer_tex-18f285f278fd62e80bd94033e14378e5.res"
+
+[deps]
+
+source_file="res://assets/sprites/figures/Boses/FightIcons_1.ase_layer_tex"
+dest_files=["res://.godot/imported/FightIcons_1.ase_layer_tex-18f285f278fd62e80bd94033e14378e5.res"]
+
+[params]
+

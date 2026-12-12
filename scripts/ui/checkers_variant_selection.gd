@@ -1,5 +1,11 @@
 extends Control
 
+@export var boss_button: Button
+
+
+func _ready() -> void:
+	BossFights.setup_button(boss_button, "checkers")
+
 func _on_russian_button_pressed() -> void:
 	GameSession.selected_variant = "russian"
 	GameSession.selected_checkers_first_move = "classic"

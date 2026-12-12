@@ -1,0 +1,68 @@
+[gd_scene load_steps=4 format=3 uid="uid://06mqn1gh5pnc"]
+
+[ext_resource type="Script" uid="uid://bk3sj30mslroe" path="res://scripts/music/MusicPlayer.gd" id="1_1hvvy"]
+[ext_resource type="LabelSettings" uid="uid://dmp3suryoj078" path="res://assets/fonts/label_settings2.tres" id="1_k61mw"]
+[ext_resource type="LabelSettings" uid="uid://k7jl2pqr88pm" path="res://assets/fonts/label_settings.tres" id="2_1hvvy"]
+
+[node name="MusicPlayer" type="PanelContainer" node_paths=PackedStringArray("audio_player", "play_button", "title_label", "author_label", "current_time_label", "progress_slider", "duration_label")]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_1hvvy")
+audio_player = NodePath("AudioStreamPlayer")
+play_button = NodePath("VBoxContainer/HBoxContainer2/PlayButton")
+title_label = NodePath("VBoxContainer/HBoxContainer/TitleLabel")
+author_label = NodePath("VBoxContainer/HBoxContainer/AuthorLabel")
+current_time_label = NodePath("VBoxContainer/HBoxContainer2/CurrentTimeLabel")
+progress_slider = NodePath("VBoxContainer/HBoxContainer2/ProgressSlider")
+duration_label = NodePath("VBoxContainer/HBoxContainer2/DurationLabel")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="HBoxContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Название"
+label_settings = ExtResource("1_k61mw")
+
+[node name="AuthorLabel" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Автор"
+label_settings = ExtResource("2_1hvvy")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="PlayButton" type="Button" parent="VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+text = "▶"
+flat = true
+
+[node name="CurrentTimeLabel" type="Label" parent="VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(85, 0)
+layout_mode = 2
+text = "00:00"
+label_settings = ExtResource("2_1hvvy")
+horizontal_alignment = 1
+
+[node name="ProgressSlider" type="HSlider" parent="VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="DurationLabel" type="Label" parent="VBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(85, 0)
+layout_mode = 2
+text = "00:00"
+label_settings = ExtResource("2_1hvvy")
+horizontal_alignment = 1

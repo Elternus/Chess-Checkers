@@ -84,6 +84,7 @@ var lost_own: int = 0
 var moving_time: float = 0.0
 var still_time: float = 0.0
 var prev_velocity: Dictionary = {}  # шашка -> скорость в прошлом кадре
+var last_collision_sound_ms: int = 0
 const SETTLE_TIME: float = 0.25  # столько секунд всё должно стоять, чтобы ход закончился
 
 # Режим competitive: сдвиг стартовых рядов в клетках (0..MAX_OFFSET от своего края).
@@ -186,6 +187,7 @@ func _on_theme_applied(_theme_id: String) -> void:
 
 ## Новая партия (в competitive — новая серия с нуля).
 func new_game() -> void:
+	AudioManager.play("game_start")
 	generation += 1
 	start_offset_white = 0
 	start_offset_black = 0
@@ -212,6 +214,17 @@ func is_human_turn() -> bool:
 
 ## Крючок: закончилась партия classic или вся серия competitive (winner: white/black/draw).
 func on_match_finished(_winner: String) -> void:
+	pass
+
+
+## Вызывается после обработки переворотов и подсчёта шашек в каждом раунде.
+## Наследники могут проверять особые условия раунда/серии.
+func on_round_resolved(
+	_white_before_flips: int,
+	_black_before_flips: int,
+	_white_after_flips: int,
+	_black_after_flips: int
+) -> void:
 	pass
 
 
@@ -284,11 +297,13 @@ func create_piece(white: bool, pos: Vector2, sprite_scene: PackedScene) -> Chapa
 
 ## Крючок: шашка перевернулась во время хода (по сети хост сообщает об этом клиенту).
 func _on_piece_flipped(_piece: ChapaevPiece) -> void:
+	AudioManager.play("flip")
 	pass
 
 
 ## Крючок: шашка выбыла с поля.
 func on_piece_fallen(_piece: ChapaevPiece) -> void:
+	AudioManager.play("piece_fly")
 	pass
 
 
@@ -382,6 +397,7 @@ func finish_aim() -> void:
 
 ## Запуск шашки оттяжкой pull (направление — противоположное pull). Используют игрок и бот.
 func launch_piece(piece: ChapaevPiece, pull: Vector2) -> void:
+	AudioManager.play("slide")
 	begin_move()
 	if pull.length() < tap_threshold:
 		do_tap(piece)
@@ -458,6 +474,12 @@ func detect_impacts() -> void:
 		var strength := (velocity - previous).length()
 		if flip_debug and strength > 50.0:
 			print("Чапаев: удар %.0f px/с (порог %.0f)" % [strength, flip_speed_threshold])
+		# Один короткий деревянный звук на столкновение, даже если изменились
+		# скорости сразу у обеих шашек.
+		var now_ms: int = Time.get_ticks_msec()
+		if strength > 90.0 and now_ms - last_collision_sound_ms >= 90:
+			AudioManager.play("collision", randf_range(-3.0, 0.0))
+			last_collision_sound_ms = now_ms
 		p.register_impact(strength)
 		prev_velocity[p] = velocity
 
@@ -480,6 +502,15 @@ func check_fallen() -> void:
 
 
 func end_turn() -> void:
+	# Снимок количества шашек ДО применения переворотов нужен для особого достижения.
+	var white_before_flips := 0
+	var black_before_flips := 0
+	for p in pieces:
+		if p.is_white:
+			white_before_flips += 1
+		else:
+			black_before_flips += 1
+
 	# Перевёрнутые шашки, оставшиеся на поле, меняют цвет;
 	# для прежнего владельца это потеря.
 	for p in pieces:
@@ -500,6 +531,13 @@ func end_turn() -> void:
 		else:
 			black_count += 1
 
+	on_round_resolved(
+		white_before_flips,
+		black_before_flips,
+		white_count,
+		black_count
+	)
+
 	if white_count == 0 or black_count == 0:
 		finish_game(white_count, black_count)
 		return
@@ -514,6 +552,7 @@ func end_turn() -> void:
 
 
 func finish_game(white_count: int, black_count: int) -> void:
+	AudioManager.play("game_end")
 	state = State.GAME_OVER
 	var result_text: String
 	if white_count == 0 and black_count == 0:

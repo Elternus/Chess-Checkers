@@ -55,6 +55,7 @@ var intro_enabled: bool = true     # анимация только при "rando
 var intro_playing: bool = false
 var pending_intro: bool = false
 var first_launch: bool = true
+var competitive_series_without_losses: bool = true
 
 
 func _ready() -> void:
@@ -82,6 +83,7 @@ func _ready() -> void:
 func new_game() -> void:
 	if intro_playing:
 		return  # рестарт во время анимации игнорируем
+	competitive_series_without_losses = true
 	super.new_game()
 
 
@@ -157,6 +159,28 @@ func build_status_text() -> String:
 
 ## Итог партии (classic) или всей серии (competitive) — в профиль игрока.
 ## Для режимов в профиле нужны ключи локализации MODE_CLASSIC и MODE_COMPETITIVE.
+func on_round_resolved(
+	white_before_flips: int,
+	black_before_flips: int,
+	white_after_flips: int,
+	black_after_flips: int
+) -> void:
+	var player_is_white := not bot_is_white
+	var player_before := white_before_flips if player_is_white else black_before_flips
+	var enemy_before := black_before_flips if player_is_white else white_before_flips
+	var player_after := white_after_flips if player_is_white else black_after_flips
+	var enemy_after := black_after_flips if player_is_white else white_after_flips
+
+	# Игрок уже не имел шашек до переворота; единственная оставшаяся
+	# шашка противника перевернулась и стала шашкой игрока.
+	if player_before == 0 and enemy_before == 1 and player_after == 1 and enemy_after == 0:
+		GameData.unlock_achievement("chapaev_last_flip_win")
+
+	# Поражение в любом раунде лишает серию условия «без проигрышных раундов».
+	if is_competitive and player_after == 0 and enemy_after > 0:
+		competitive_series_without_losses = false
+
+
 func on_match_finished(winner: String) -> void:
 	var player_is_white: bool = not bot_is_white
 	var outcome: String = "draw"
@@ -164,6 +188,16 @@ func on_match_finished(winner: String) -> void:
 		outcome = "win" if (winner == "white") == player_is_white else "loss"
 	var mode: String = "competitive" if is_competitive else "classic"
 	PlayerStats.record_game("chapaev", mode, "bot", outcome, GameSession.selected_difficulty)
+	
+	if outcome == "win":
+		var variant_prefix := "chapaev_classic" if mode == "classic" else "chapaev_competitive"
+		var difficulty_suffix := str(GameSession.selected_difficulty)
+		var achievement_id := "%s_%s_win" % [variant_prefix, difficulty_suffix]
+		GameData.unlock_achievement(achievement_id)
+		if is_competitive and competitive_series_without_losses:
+			GameData.unlock_achievement("chapaev_competitive_undefeated")
+			if difficulty == "hard":
+				GameData.unlock_achievement("chapaev_competitive_hard_undefeated")
 
 
 # ---------------------------------------------------------------- анимация первого хода
